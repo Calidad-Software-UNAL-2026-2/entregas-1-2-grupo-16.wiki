@@ -18,13 +18,13 @@ prácticas específicas y genéricas del CMMI asociados a dichos procesos.
 
 ## 2. Uso y adaptación de las normas.
 ### 2.1 ISO/IEC/IEEE 12207:2017 — Proceso 6.3.1.3 
-Todo proyecto debe ser viable en esfuerzos, cronograma y presupuesto. Con el Proceso de Planeación de Proyecto se busca desarrollar y producir planes de proyecto efectivos y factibles. Para este paso nos interesa establecer cronogramas para la realización de tareas y recursos necesarios para cumplir con ciertas tareas.
+Todo proyecto debe ser viable en esfuerzos, cronograma y presupuesto. Con el Proceso de Planeación de Proyecto se busca desarrollar y producir planes de proyecto efectivos y factibles. Para este paso nos interesa establecer cronogramas y recursos necesarios para la realización de tareas.
 
 De la normativa ISO/IEC/IEEE 12207:2017 tomamos las siguientes tareas y actividades que nos permitan llevar a cabo este propósito.
 |Actividad de 6.3.1.3|Decisión|Justificación|
 |---|---|---|
-|**a) Definir el proyecto:** (tareas a.1: Identificar objetivos y restricciones del proyecto, y a.5: Definir y mantener los procesos que se aplicarán al proyecto)|**Parcial**|Se adapta exclusivamente la identificación de objetivos y **restricciones** del proyecto que afecten directamente costos y tiempos de ejecución del proyecto|
-||||
+|**a) Definir el proyecto:** (tareas a.1: Identificar objetivos y restricciones del proyecto, y a.5: Definir y mantener los procesos que se aplicarán al proyecto)|**Parcial**|Se adapta exclusivamente la identificación de objetivos, **restricciones** y procesos que afecten directamente costos y tiempos de ejecución del proyecto|
+|**b) Plan de Proyecto y Gestión Técnica:** (tareas b.1: Definir y mantener un cronograma de proyecto basado en objetivos técnicos y de gestión y estimación de esfuerzos; b.2: Definir los criterios de logro para las puertas de decisión de cada etapa del ciclo de vida, las fechas de entrega y las principales dependencias de entradas y salidas externas; b.3: Definir los costos y planear un presupuesto; b.4 y b.5?)|**Parcial**|Gestionan tiempos de entrega, duración, dependecia y secuencia de actividades, así como factores que tienen lugar en los costos del proyecto|
 
 ---
 
