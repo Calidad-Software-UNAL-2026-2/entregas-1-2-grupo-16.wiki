@@ -13,7 +13,7 @@ Registren aquí el reparto antes de empezar.
 | Integrante (usuario de GitHub) | Ejercicio de *tailoring* que lidera |
 |---|---|
 | | Paso 5 — gestión de riesgos |
-| | Paso 6 — estimación, cronograma y presupuesto |
+| SamuelRamirezM | Paso 6 — estimación, cronograma y presupuesto |
 | | Paso 7 — proceso 1: |
 | | Paso 7 — proceso 2: |
 | | Paso 7 — proceso 3: |
