@@ -16,6 +16,7 @@ prácticas específicas y genéricas del CMMI asociados a dichos procesos.
 
 ## 1. Introducción
 
+
 ## 2. Uso y adaptación de las normas.
 ### 2.1 ISO/IEC/IEEE 12207:2017 — Proceso 6.3.1.3 (Proceso de Planificación del Proyecto)
 Todo proyecto debe ser viable en esfuerzos, cronograma y presupuesto. Con el Proceso de Planeación de Proyecto se busca desarrollar y producir planes de proyecto efectivos y factibles. Para este paso nos interesa establecer cronogramas y recursos necesarios para la realización de tareas.
