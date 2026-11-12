@@ -24,10 +24,9 @@ En esta sección se detalla cómo se abordará el proceso de estimación de esfu
 |Issues + vista Registro de Requisitos|Requisitos funcionales y no funcionales|Insumo para la ejecución de las técnicas FPA y Planning Poker|
 |[02e-Requisitos-Interfaz](https://github.com/Calidad-Software-UNAL-2026-2/entrega1-grupo-16/wiki/02e-Requisitos-Interfaz)|Interacciones con otros sistemas|Permite identificar recursos y costos adicionales que se tendrán en cuenta en la realización del proyecto|
 |[03a-Mapa-Procesos-Caracterizacion](https://github.com/Calidad-Software-UNAL-2026-2/entrega1-grupo-16/wiki/03a-Mapa-Procesos-Caracterizacion)|Mapa de procesos|Ubica este proceso dentro del conjunto de procesos del proyecto|
-|[04a-Tailoring-Normativo-Planificacion-Proyecto](https://github.com/Calidad-Software-UNAL-2026-2/entrega1-grupo-16/wiki/04a-Tailoring-Normativo-Planificacion-Proyecto)||Insumo|
-|[04b-Declaracion-Alcance](https://github.com/Calidad-Software-UNAL-2026-2/entrega1-grupo-16/wiki/04b-Declaracion-Alcance)|Alcance, entregables y EDT/WBS|Insumo|
-|[04c-Modelo-Ciclo-Vida](https://github.com/Calidad-Software-UNAL-2026-2/entrega1-grupo-16/wiki/04c-Modelo-Ciclo-Vida)|Modelo de ciclo de vida seleccionado y justificado|Insumo|
-|05a|Introducción a los posibles riesgos del proyecto|Insumo|
+|[04b-Declaracion-Alcance](https://github.com/Calidad-Software-UNAL-2026-2/entrega1-grupo-16/wiki/04b-Declaracion-Alcance)|Alcance, entregables y EDT/WBS|Permite conocer hitos clave en el desarrollo del proyecto, lo que facilita programar secciones de tiempo más manejables y calcular una línea base de costos más fundamentada|
+|[04c-Modelo-Ciclo-Vida](https://github.com/Calidad-Software-UNAL-2026-2/entrega1-grupo-16/wiki/04c-Modelo-Ciclo-Vida)|Modelo de ciclo de vida seleccionado y justificado|Da una orientación a cómo se debe distribuir el presupuesto y manejar los tiempos según el modelo de ciclo de vida elegido|
+|[05a-Intro-Gestion-Riesgos](https://github.com/Calidad-Software-UNAL-2026-2/entrega1-grupo-16/wiki/05a-Intro-Gestion-Riesgos)|Introducción a los riesgos del proyecto|Provee información que permite prever retrasos en el cronograma, gastos imprevistos y capacidad de trabajo|
 
 ## 2. Uso y adaptación de las normas.
 ### 2.1 ISO/IEC/IEEE 12207:2017 — Proceso 6.3.1.3 (Proceso de Planificación del Proyecto)
@@ -38,8 +37,16 @@ De la norma ISO/IEC/IEEE 12207:2017 se tomaron las siguientes tareas y actividad
 |---|---|---|
 |**a) Definir el proyecto:** (tareas a.1: Identificar objetivos y restricciones del proyecto, y a.5: Definir y mantener los procesos que se aplicarán al proyecto)|**Parcial**|Se adapta exclusivamente la identificación de objetivos, **restricciones** y procesos que afecten directamente costos y tiempos de ejecución del proyecto|
 |**b) Plan de Proyecto y Gestión Técnica:** (tareas b.1: Definir y mantener un cronograma de proyecto basado en objetivos técnicos y de gestión y estimación de esfuerzos; b.2: Definir los criterios de logro para las puertas de decisión de cada etapa del ciclo de vida, las fechas de entrega y las principales dependencias de entradas y salidas externas; b.3: Definir los costos y planear un presupuesto; b.4 y b.5?)|**Parcial**|Gestionan tiempos de entrega, duración, dependencia y secuencia de actividades, así como factores que influyen en los costos del proyecto|
+|c) Activar el proyecto|**No aplica**|Da inicio a la ejecución del Plan de Proyecto, actividad que no abordamos en este curso|
 
 ### 2.2 Prácticas genéricas según la normativa CMMI
+| Práctica genérica | Qué exige | Cómo se cumple en el proyecto |
+|---|---|---|
+| **GP 2.2 Planificar el proceso** | Definir cómo se ejecutará el proceso | En este caso usa el plan breve de la rúbrica del proyecto *(Para los demás procesos deberán redactarlo como un apartado más de este mismo documento)* con pasos secuenciales y criterio de salida |
+| **GP 2.3 Proveer recursos** | Disponer de los recursos para ejecutarlo | GitHub como sistema habilitante, tiempo de trabajo del equipo y documentos de referencia |
+| **GP 2.4 Asignar responsabilidades** | Designar responsables | Los responsables (Rol o Persona) son caracterizados en la narrativa de implementación |
+| **GP 2.6 Administrar la configuración** | Controlar versiones y líneas base | Historial de la wiki y de los Issues; línea base aprobada por el equipo |
+| **GP 2.7 Identificar e involucrar a los interesados** | Determinar quiénes intervienen y cómo | Interesados hipotéticos; el docente o monitor aclara dudas |
 
 ### 2.3 Prácticas específicas según la normativa CMMI
 Actividades complementarias a la norma ISO/IEC/IEEE 12207:2017. Incluyen las actividades necesarias para estimar esfuerzos, costos y establecer el cronograma del proyecto.
@@ -55,11 +62,6 @@ Actividades complementarias a la norma ISO/IEC/IEEE 12207:2017. Incluyen las act
 |SP 3.3 Ajustar el plan de proyecto para reflejar recursos estimados vs. disponibles|Aplica: Es indispensable para equilibrar la carga de trabajo y ajustar el alcance o las fechas según la disponibilidad real del equipo de la compañía|
 
 ## 3. Narración del proceso
-> Caso de implementación: La compañía Nove desea estimar el esfuerzo, costos y cronograma para su proyecto con la veterinaria Huellitas (continuación
-> ejemplo del Paso 2)
->
->
->
 
 ### 3.1 Describir y delimitar el proyecto: ...
 
