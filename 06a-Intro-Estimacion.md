@@ -30,16 +30,16 @@ En esta sección se detalla cómo se abordará el proceso de estimación de esfu
 
 ## 2. Uso y adaptación de las normas.
 ### 2.1 ISO/IEC/IEEE 12207:2017 — Proceso 6.3.1.3 (Proceso de Planificación del Proyecto)
-Todo proyecto debe ser viable en esfuerzos, cronograma y presupuesto. Con el Proceso de Planeación de Proyecto se busca desarrollar y producir planes de proyecto efectivos y factibles. Para este paso nos interesa establecer cronogramas y recursos necesarios para la realización de tareas.
+La estimación de esfuerzos, cronograma y presupuesto hace parte del Proceso de Planeación de Proyecto, el cual tiene como objetivo desarrollar y producir planes de proyecto efectivos y factibles. Para este paso en particular nos interesa establecer cronogramas y recursos necesarios para la realización de tareas.
 
-De la norma ISO/IEC/IEEE 12207:2017 se tomaron las siguientes tareas y actividades que permitirán llevar a cabo este propósito.
+De la norma ISO/IEC/IEEE 12207:2017 se incluyeron las siguientes tareas y actividades que permitirán llevar a cabo este propósito.
 |Actividad de 6.3.1.3|Decisión|Justificación|
 |---|---|---|
 |**a) Definir el proyecto:** (tareas a.1: Identificar objetivos y restricciones del proyecto, y a.5: Definir y mantener los procesos que se aplicarán al proyecto)|**Parcial**|Se adapta exclusivamente la identificación de objetivos, **restricciones** y procesos que afecten directamente costos y tiempos de ejecución del proyecto|
-|**b) Plan de Proyecto y Gestión Técnica:** (tareas b.1: Definir y mantener un cronograma de proyecto basado en objetivos técnicos y de gestión y estimación de esfuerzos; b.2: Definir los criterios de logro para las puertas de decisión de cada etapa del ciclo de vida, las fechas de entrega y las principales dependencias de entradas y salidas externas; b.3: Definir los costos y planear un presupuesto; b.4 y b.5?)|**Parcial**|Gestionan tiempos de entrega, duración, dependencia y secuencia de actividades, así como factores que influyen en los costos del proyecto|
+|**b) Plan de Proyecto y Gestión Técnica:** (tareas b.1: Definir y mantener un cronograma de proyecto basado en objetivos técnicos y de gestión y estimación de esfuerzos; b.2: Definir los criterios de logro para las puertas de decisión de cada etapa del ciclo de vida, las fechas de entrega y las principales dependencias de entradas y salidas externas; b.3: Definir los costos y planear un presupuesto; b.4: Definir roles, responsabilidades, rendición de cuentas y autoridades; b.5: Definir la infraestructura y servicios requeridos)|**Parcial**|Gestionan tiempos de entrega, duración, dependencia y secuencia de actividades, así como factores que influyen en los costos del proyecto|
 |c) Activar el proyecto|**No aplica**|Da inicio a la ejecución del Plan de Proyecto, actividad que no abordamos en este curso|
 
-### 2.2 Prácticas genéricas según la normativa CMMI
+### 2.2 Prácticas genéricas según la norma CMMI
 | Práctica genérica | Qué exige | Cómo se cumple en el proyecto |
 |---|---|---|
 | **GP 2.2 Planificar el proceso** | Definir cómo se ejecutará el proceso | En este caso usa el plan breve de la rúbrica del proyecto *(Para los demás procesos deberán redactarlo como un apartado más de este mismo documento)* con pasos secuenciales y criterio de salida |
@@ -61,9 +61,29 @@ Actividades complementarias a la norma ISO/IEC/IEEE 12207:2017. Incluyen las act
 |**SG 3 Obtener el compromiso de los interesados acerca del plan de proyecto**|Aplica|
 |SP 3.3 Ajustar el plan de proyecto para reflejar recursos estimados vs. disponibles|Aplica: Es indispensable para equilibrar la carga de trabajo y ajustar el alcance o las fechas según la disponibilidad real del equipo de la compañía|
 
-## 3. Narración del proceso
+## 3. Narración del proceso: Cómo se va a implementar
 
-### 3.1 Describir y delimitar el proyecto: ...
+### 3.1 Institucionalización: se habla de la planificación del proyecto, responsabilidades y recursos
+Aquí voy a mencionar:
+CMMI Genérico: GP 2.2 Planificar el proceso (decir cómo se redactó esta misma sección), GP 2.3 Proveer recursos (Explicar las herramientas y recursos que hacen posible la ejecución de este paso), GP 2.4 Asignar responsabilidades (En este caso que yo hice solo este paso si es necesario definir los roles? Tambien lo podría tomar desde la perspectiva que, para ejecutar planning poker, nos podemos repartir roles para simularlo)
+
+### 3.2 Preparación: Disposición de recursos, interesados y definición de proyecto
+Aquí voy a tratar las partes iniciales para comenzar a ejecutar la estimación, por ejemplo:
+GP 2.6 Administrar la configuración (Para documentar todos los procedimientos y tenerlos centralizados en el GitHub), GP 2.7 Identificar e involucrar a los interesados (Tener la disposición de los miembros del equipo y el profesor, monitor y modelos de IA para que todo se lleve a cabo), De la ISO la actividad a) (Necesitamos contextualizarnos del alcance del proyecto, sus restricciones y procesos que pueden tener influencia en la estimación. Aquí podemos hacer una pequeña referencia a los DOCUMENTOS incluidos en la tabla inicial, especialmente los 2.X y 4.X), tal vez de CMMI usamos SG 3 (que habla de un tema similar a lo de comprometer a los involucrados, pero desde una perspectiva más enfocada no al proyecto como tal, sino al proceso específico que estamos tratando: Planificación de proyecto. De igual forma, podríamos intentar unificarlos en uno solo para no ser redundantes)
+
+### 3.3 Estimación: Un primer acercamiento a lo que se espera costará el proyecto
+Aquí trato los temas que ya tienen que ver con la estimación, específicamente lo que genera la información "previa" a los cálculos reales, esto es, la ejecución del Planning Poker y FPA antes de curva S y Gantt
+Usaremos: De CMMI SG 1/SP 1.4 (Donde se aplicará la estimación por medio de las técnicas). Este se queda corto, pero podemos expandirlo un poquito con una explicación de cómo es que vamos a ejecutar las actividades FPA y Planning
+
+### 3.4 Formalización de las estimaciónes
+Aquí si tomamos todo lo que estimamos y lo convertimos en información más precisa y útil para el proyecto:
+La principal sería la actividad b) de la ISO (es prácticamente el pilar de este paso. Viendo bien cada "sub actividad" hay algunas que se pueden incluir en pasos anteriores, pero eso lo podemos revisar mejor más adelante). De CMMI usamos: SG 2, SP 2.1 Establecer el cronograma y el presupuesto del proyecto (Literalmente la base del paso 6 tambien), SP 2.4 (Yo creo que este PUEDE ir en la planificación tambien. Nuevamente, luego le damos otra revisada), SP 3.3 Ajustar el plan de proyecto para reflejar recursos estimados vs. disponibles (Como para contrastar lo que se estimó con lo que realmente se tiene. Yo lo veo como "aterrizar" las ideas que se estimaron a algo que efectivamente si se va a poder cumplir)
+
+### 3.5 Revisión final
+Se puede explicar un poco cómo se confirmó que el proceso ya estaba terminado. Si hay alguna norma que se pueda citar, lo hacemos
+
+### 3.6 Resultados
+Lo que se obtuvo, y una conclusión muy sencillita del trabajo realizado. Se pueden discutir un poco los resultados obtenidos si es de interés para el profe/monitor
 
 ---
 
