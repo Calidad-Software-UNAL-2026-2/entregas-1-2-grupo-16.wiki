@@ -48,7 +48,7 @@ De la norma ISO/IEC/IEEE 12207:2017 se incluyeron las siguientes tareas y activi
 | **GP 2.6 Administrar la configuración** | Controlar versiones y líneas base | Historial de la wiki y de los Issues; línea base aprobada por el equipo |
 | **GP 2.7 Identificar e involucrar a los interesados** | Determinar quiénes intervienen y cómo | Interesados hipotéticos; el docente o monitor aclara dudas |
 
-### 2.3 Prácticas específicas según la normativa CMMI
+### 2.3 Prácticas específicas según la norma CMMI
 Actividades complementarias a la norma ISO/IEC/IEEE 12207:2017. Incluyen las actividades necesarias para estimar esfuerzos, costos y establecer el cronograma del proyecto.
 
 |Objetivo/Práctica|Aplicación|
@@ -68,24 +68,20 @@ A continuación se profundiza en cómo se espera llevar a cabo el proceso de est
 Como paso previo a la estimación de esfuerzos, [MIEMBRO 1] redactó una sección en la wiki donde se identifican los insumos requeridos como base, los pasos a seguir y los elementos resultantes: Estimación inicial y sus resultados, cronograma en la sección Project de GitHub y el presupuesto calculado con apoyo de una Curva S (GP 2.2 Planificar el proceso). El equipo usó cómo recursos el repositorio de GitHub, Excel para los cálculos de [presupuesto], los documentos guía del curso y el tiempo de trabajo de los integrantes [especificar cuantas horas?] (GP 2.3 Proveer recursos). Debido a que se exigía que este paso fuera realizado por solo un integrante, [MIEMBRO 1] le asignó roles a cada miembro del equipo para ejecutar la actividad de Planning Poker [De pronto añadir una norma donde se asignen roles?], y este mismo se encargó de hacer los cálculos correspondientes a FPA, establecer el cronograma y determinar el presupuesto (GP 2.4 Asignar responsabilidades) [En este caso que yo hice solo este paso si es necesario definir los roles? Tambien lo podría tomar desde la perspectiva de que, para ejecutar planning poker, nos podemos repartir roles para simularlo. Otra opción es que esta norma se elimine]
 
 ### 3.2 Preparación: [Antecedentes], interesados y definición de proyecto.
-Con el fin de dejar todo listo para el proceso de estimación, es necesario proveer algunos elementos que faciliten y mejoren la realización. En primer lugar, aprovechamos el GitHub para documentar todos los procedimientos realizados y tenerlos centralizados en este mismo espacio para el acceso a todos los miembros del equipo (GP 2.6 Administrar la configuración). 
-Luego es necesario involucrar a los interesados, por lo que identificamos la disponibilidad de cada miembro del equipo, el apoyo del profesor, el monitor y la inteligencia artificial como los principales involucrados en el proyecto (GP 2.7 Identificar e involucrar a los interesados). AQUI QUEDAMOS POR HOYYY
-Aquí voy a tratar las partes iniciales para comenzar a ejecutar la estimación, por ejemplo:
-De la ISO la actividad a) (Necesitamos contextualizarnos del alcance del proyecto, sus restricciones y procesos que pueden tener influencia en la estimación. Aquí podemos hacer una pequeña referencia a los DOCUMENTOS incluidos en la tabla inicial, especialmente los 2.X y 4.X), tal vez de CMMI usamos SG 3 (que habla de un tema similar a lo de comprometer a los involucrados, pero desde una perspectiva más enfocada no al proyecto como tal, sino al proceso específico que estamos tratando: Planificación de proyecto. De igual forma, podríamos intentar unificarlos en uno solo para no ser redundantes)
+Buscando dejar todo listo para el proceso de estimación, se proveen algunos elementos que facilitan y mejoran su realización. En primer lugar, se aprovechó el repositorio de GitHub para documentar todos los procedimientos realizados y tenerlos centralizados en este mismo espacio para el fácil acceso de todos los miembros del equipo (GP 2.6 Administrar la configuración). 
+Ahora, es necesario involucrar a los interesados, por lo que se identificó que la disponibilidad de cada miembro del equipo, el apoyo del profesor, el monitor y la inteligencia artificial serían los principales involucrados en el proyecto (GP 2.7 Identificar e involucrar a los interesados) y cumpliendo con la práctica específica CMMI SG 3 (Obtener el compromiso de los interesados acerca del plan de proyecto) para garantizar que todos tuvieran participación en las actividades. De igual forma, para realizar una estimación más precisa, informada y delimitada, se usaron como apoyo algunos documentos base construidos en pasos anteriores, como lo son la definición de alcance y modelo de ciclo de vida del Paso 4, los riesgos identificados en el Paso 5 y la línea base de requisitos construida en el Paso 2, dando cumplimiento a las actividades a.1 (Identificar objetivos y restricciones del proyecto) y a.5 (Definir y mantener los procesos que se aplicarán al proyecto) de la norma ISO/IEC/IEEE 12207:2017 en el proceso 6.3.1.3.
 
-### 3.3 Estimación: Un primer acercamiento a lo que se espera costará el proyecto
-Aquí trato los temas que ya tienen que ver con la estimación, específicamente lo que genera la información "previa" a los cálculos reales, esto es, la ejecución del Planning Poker y FPA antes de curva S y Gantt
-Usaremos: De CMMI SG 1/SP 1.4 (Donde se aplicará la estimación por medio de las técnicas). Este se queda corto, pero podemos expandirlo un poquito con una explicación de cómo es que vamos a ejecutar las actividades FPA y Planning
+### 3.3 Estimación: Un primer acercamiento a cronograma y presupuesto
+Una vez todo estaba a disposición del equipo, se pasó a realizar una sesión de la técnica Plannig Poker con todos los miembros [o los que estén]. Para ello, a cada integrante del equipo se le asignó un rol y se comenzó a presentar, uno por uno, los requisitos funcionales definidos en el Paso 2, para que todos los evaluaran según su nivel de dificultad estimado. Cuando se tuvieron los resultados, se [hizo algo con ellos] y luego se pasó a FPA, que se hizo [de esta manera]. A partir de aquí se tienen unos buenos cimientos sobre los cuales se pueden establecer valores y datos más precisos para el esfuerzo, cronograma y presupuesto del proyecto. Con esto se cumple el objetivo específico SG 1 (Establecer estimaciones) y la práctica específica SP 1.4 (Estimar esfuerzo y costo del proyecto) de la norma CMMI.
 
-### 3.4 Formalización de las estimaciónes
+### 3.4 Formalización: Esfuerzo, cronograma y presupuestos establecidos
+Posterior a las aproximaciones calculadas en la etapa anterior, se comienza a hacer los cálculos correspondientes [de esta manera] (Proceso 6.3.1.3, actividad b, tareas b.1: Definir y mantener un cronograma de proyecto basado en objetivos técnicos y de gestión y estimación de esfuerzos; b.2: Definir los criterios de logro para las puertas de decisión de cada etapa del ciclo de vida, las fechas de entrega y las principales dependencias de entradas y salidas externas; b.3: Definir los costos y planear un presupuesto y práctica SP 2.1 Establecer el cronograma y el presupuesto del proyecto, de CMMI). [Cómo puedo incluir el SP 3.3 si no se con qué recursos contaría en el proyecto real?]
+
 Aquí si tomamos todo lo que estimamos y lo convertimos en información más precisa y útil para el proyecto:
 La principal sería la actividad b) de la ISO (es prácticamente el pilar de este paso. Viendo bien cada "sub actividad" hay algunas que se pueden incluir en pasos anteriores, pero eso lo podemos revisar mejor más adelante). De CMMI usamos: SG 2, SP 2.1 Establecer el cronograma y el presupuesto del proyecto (Literalmente la base del paso 6 tambien), SP 2.4 (Yo creo que este PUEDE ir en la planificación tambien. Nuevamente, luego le damos otra revisada), SP 3.3 Ajustar el plan de proyecto para reflejar recursos estimados vs. disponibles (Como para contrastar lo que se estimó con lo que realmente se tiene. Yo lo veo como "aterrizar" las ideas que se estimaron a algo que efectivamente si se va a poder cumplir)
 
-### 3.5 Revisión final
-Se puede explicar un poco cómo se confirmó que el proceso ya estaba terminado. Si hay alguna norma que se pueda citar, lo hacemos
-
-### 3.6 Resultados
-Lo que se obtuvo, y una conclusión muy sencillita del trabajo realizado. Se pueden discutir un poco los resultados obtenidos si es de interés para el profe/monitor
+### 3.5 Resultados
+Lo que se obtuvo, y una conclusión muy sencillita del trabajo realizado. Se pueden discutir un poco los resultados obtenidos si es de interés para el profe/monitor [Cuando los tenga]
 
 ---
 
