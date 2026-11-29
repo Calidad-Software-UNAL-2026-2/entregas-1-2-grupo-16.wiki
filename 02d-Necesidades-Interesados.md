@@ -6,6 +6,13 @@ cada actor para que se cumpla la necesidad de negocio._
 | Interesado | Necesidad | Relacionada con (necesidad de negocio) |
 |---|---|---|
 | | | |
+| | | |
+| | | |
+| | | |
+| | | |
+| | | |
+| | | |
+| | | |
 
 > Los requisitos funcionales y no funcionales (desglose de estas
 > necesidades) se gestionan como **Issues**: cada módulo es un issue padre
