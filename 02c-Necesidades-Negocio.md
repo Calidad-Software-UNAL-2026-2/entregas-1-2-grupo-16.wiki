@@ -2,7 +2,7 @@
 
 _El porqué de alto nivel del proyecto: qué problema de negocio resuelve._
 
-| ID  | Necesidad                    |
+| N-01  | Reducción de barreras en el acceso a la información digital  |
 | :-- | :--------------------------- |
 | N-1 | [Describe la necesidad aquí] |
 
