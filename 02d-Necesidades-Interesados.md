@@ -5,8 +5,7 @@ cada actor para que se cumpla la necesidad de negocio._
 
 | Interesado | Necesidad | Relacionada con (necesidad de negocio) |
 |---|---|---|
-|**Usuario final** (persona con discapacidad visual)|Necesita acceder de manera autónoma a la información contenida en documentos digitales y archivos web, sin que su condición visual represente una barrera para consultar y comprender dichos contenidos.
- | |
+|**Usuario final** (persona con discapacidad visual)|Necesita acceder de manera autónoma a la información contenida en documentos digitales y archivos web, sin que su condición visual represente una barrera para consultar y comprender dichos contenidos. |**N-01** |
 | | | |
 | | | |
 | | | |
