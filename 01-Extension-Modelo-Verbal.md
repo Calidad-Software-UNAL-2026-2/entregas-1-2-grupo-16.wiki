@@ -4,7 +4,7 @@
 > asociado, señalados explícitamente como decisión del equipo (no parte
 > del enunciado original).
 
-## Funcionalidad 1. Compatibilidad con líneas Braille
+# Funcionalidad 1. Compatibilidad con líneas Braille
 
 Cuando el usuario final (persona con discapacidad visual) conecta un dispositivo de línea Braille físico a su smartphone, tableta o PC, el sistema detecta automáticamente el periférico y habilita la transmisión del texto hacia este. Para iniciar la lectura táctil, el sistema traduce en tiempo real el contenido de la interfaz, las páginas web o los documentos cargados (PDF, Word, HTML) a los caracteres del dispositivo.
 La transmisión táctil refleja exclusivamente el documento activo o la sección de la aplicación que el usuario esté enfocando en ese instante. Si el usuario alterna entre varios documentos abiertos, la línea Braille se actualizará automáticamente para mostrar únicamente el texto del archivo que se encuentre en primer plano.
@@ -20,7 +20,7 @@ Tras la conexión de un dispositivo de línea Braille a la aplicación, la tradu
 
 Esta integración materializa la accesibilidad universal que sustenta el proyecto "ScreenReader". Es una característica crítica para incluir a usuarios con sordoceguera, quienes no pueden beneficiarse de la tecnología de síntesis de voz. Además, otorga autonomía a los usuarios con discapacidad visual que requieren privacidad al revisar datos sensibles en entornos públicos, o que necesitan estudiar textos con ortografía compleja, código o formatos donde el audio resulta insuficiente. Su implementación es un paso estratégico para asegurar que la aplicación sea bien recibida y alcance el índice de satisfacción superior al 85% esperado en las pruebas de usabilidad.
 
-## Funcionalidad 2. Generación automática de contextualización
+# Funcionalidad 2. Generación automática de contextualización
 
 Como decisión del equipo, se propone incorporar una funcionalidad que permita generar una contextualización previa de los documentos cargados por el usuario. Mediante técnicas de inteligencia artificial, el sistema analizará el contenido del documento y generará una breve introducción que explique de qué trata, cuál es su temática principal y qué tipo de información puede encontrar el usuario en él. Esta contextualización podrá ser reproducida en voz alta antes de iniciar la lectura completa, permitiendo que las personas con discapacidad visual tengan una idea general del contenido que van a escuchar.
 
