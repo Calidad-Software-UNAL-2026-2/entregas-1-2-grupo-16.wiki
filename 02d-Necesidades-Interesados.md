@@ -16,6 +16,9 @@ cada actor para que se cumpla la necesidad de negocio._
 |Requiere utilizar la herramienta desde diferentes dispositivos y entornos tecnológicos, manteniendo una experiencia de uso accesible, comprensible y consistente. |**N-03**|
 |Necesita que la información personal y los documentos utilizados durante sus actividades sean tratados de manera segura y respetando su privacidad.     | **N-04**|
 
+
+***
+
 ## **Administrador del sistema** 
 
 | Necesidad | Relacionada con (necesidad de negocio) |
