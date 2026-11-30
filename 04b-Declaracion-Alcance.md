@@ -68,26 +68,26 @@ La siguiente tabla constituye el índice maestro consolidado de todos los artefa
 
 | Artefacto | Ubicación en GitHub | Contenido del Entregable según la Rúbrica |
 | --- | --- | --- |
-| **Extensión del modelo verbal** | `Wiki: 01-Extensión-Modelo-Verbal` | Funcionalidades adicionales propuestas por el equipo (Compatibilidad Braille y Contextualización IA) con sus respectivos requisitos de calidad y justificación. |
-| **Tailoring de requisitos (Referencia)** | `Wiki: 02a-Tailoring-Normativo-Requisitos` | Caso ilustrativo de referencia sobre cómo adaptar la ISO/IEC/IEEE 12207 y CMMI con BABOK v3. |
-| **Actores** | `Wiki: 02b-Actores` | Definición de roles del sistema: Usuario final con discapacidad visual, Administrador, Instituciones y Desarrolladores. |
-| **Necesidades del negocio** | `Wiki: 02c-Necesidades-Negocio` | Problema de negocio de alto nivel (N-01 a N-06) enfocado en la eliminación de barreras digitales e inclusión. |
-| **Necesidades de los interesados** | `Wiki: 02d-Necesidades-Interesados` | Expectativas y requerimientos detallados de cada actor para dar cumplimiento a las necesidades de negocio. |
-| **Requisitos de interfaz** | `Wiki: 02e-Requisitos-Interfaz` | Especificación de librerías (`pypdf`, `python-docx`, `beautifulsoup`, `louis`, `Vosk`) y controladores de hardware (`BRLTTY`). |
+| **Extensión del modelo verbal** | Wiki: [[01-Extensión-Modelo-Verbal]] | Funcionalidades adicionales propuestas por el equipo (Compatibilidad Braille y Contextualización IA) con sus respectivos requisitos de calidad y justificación. |
+| **Tailoring de requisitos (Referencia)** | Wiki: [[02a-Tailoring-Normativo-Requisitos]] | Caso ilustrativo de referencia sobre cómo adaptar la ISO/IEC/IEEE 12207 y CMMI con BABOK v3. |
+| **Actores** | Wiki: [[02b-Actores]] | Definición de roles del sistema: Usuario final con discapacidad visual, Administrador, Instituciones y Desarrolladores. |
+| **Necesidades del negocio** | Wiki: [[02c-Necesidades-Negocio]] | Problema de negocio de alto nivel (N-01 a N-06) enfocado en la eliminación de barreras digitales e inclusión. |
+| **Necesidades de los interesados** | Wiki: [[02d-Necesidades-Interesados]] | Expectativas y requerimientos detallados de cada actor para dar cumplimiento a las necesidades de negocio. |
+| **Requisitos de interfaz** | Wiki: [[02e-Requisitos-Interfaz]] | Especificación de librerías (`pypdf`, `python-docx`, `beautifulsoup`, `louis`, `Vosk`) y controladores de hardware (`BRLTTY`). |
 | **Requisitos funcionales y no funcionales** | `Issues` (`tipo:modulo`, `tipo:funcional`, `tipo:no-funcional`) + `Project: Registro de Requisitos` | Requisitos atómicos con historias de usuario, criterios de aceptación, métricas, umbrales y trazabilidad (38 RF y 16 RNF). |
-| **Mapa de procesos (Completo)** | `Wiki: 03a-Mapa-Procesos-Caracterizacion` | Caracterización formal (Entradas, Actividades, Salidas, Recursos) de procesos estratégicos, de apoyo y clave según ISO 12207:2017. |
+| **Mapa de procesos (Completo)** | Wiki: [[03a-Mapa-Procesos-Caracterizacion]] | Caracterización formal (Entradas, Actividades, Salidas, Recursos) de procesos estratégicos, de apoyo y clave según ISO 12207:2017. |
 | **Mapa de procesos (Clave, generado)** | `docs/mapa-procesos.md` | Documento interactivo generado automáticamente mediante workflow de GitHub Actions. |
-| **Tailoring de planificación (Referencia)** | `Wiki: 04a-Tailoring-Normativo-Planificacion-Proyecto` | Ejemplo resuelto de tailoring de planificación para la ISO 12207 y CMMI. |
-| **Alcance, EDT y entregables** | `Wiki: 04b-Declaracion-Alcance` | Objetivos, restricciones, alcance in-scope/out-of-scope, WBS jerárquico e índice maestro de entregables. |
-| **Modelo de ciclo de vida** | `Wiki: 04c-Modelo-Ciclo-Vida` | Definición, orden de procesos, justificación técnica y diagrama gráfico del Modelo Iterativo. |
-| **Introducción a gestión de riesgos** | `Wiki: 05a-Intro-Gestion-Riesgos` | Tailoring normativo de gestión de riesgos (ISO 12207 y CMMI) con citas textuales y estrategia del equipo. |
+| **Tailoring de planificación (Referencia)** | Wiki: [[04a-Tailoring-Normativo-Planificacion-Proyecto]] | Ejemplo resuelto de tailoring de planificación para la ISO 12207 y CMMI. |
+| **Alcance, EDT y entregables** | Wiki: [[04b-Declaracion-Alcance]] | Objetivos, restricciones, alcance in-scope/out-of-scope, WBS jerárquico e índice maestro de entregables. |
+| **Modelo de ciclo de vida** | Wiki: [[04c-Modelo-Ciclo-Vida]] | Definición, orden de procesos, justificación técnica y diagrama gráfico del Modelo Iterativo. |
+| **Introducción a gestión de riesgos** | Wiki: [[05a-Intro-Gestion-Riesgos]] | Tailoring normativo de gestión de riesgos (ISO 12207 y CMMI) con citas textuales y estrategia del equipo. |
 | **Registro de riesgos** | `Issues` (label `riesgo`) + `Project: Registro de Riesgos` | Matriz de riesgos identificados (`[RSG-XX]`) con causa, efecto, responsable, análisis cualitativo y plan de acción. |
-| **Introducción a estimación + FPA/Poker** | `Wiki: 06a-Intro-Estimación` | Tailoring normativo de estimación, adjunto de hoja de cálculo con FPA (Puntos de Función) y Planning Poker. |
+| **Introducción a estimación + FPA/Poker** | Wiki: [[06a-Intro-Estimación]] | Tailoring normativo de estimación, adjunto de hoja de cálculo con FPA (Puntos de Función) y Planning Poker. |
 | **Cronograma, PERT y ruta crítica** | `Issues` (label `actividad`) + `Project: vista Roadmap` | Hitos (Milestones), actividades (`[ACT-XX]`), estimaciones PERT, identificación de ruta crítica y diagrama de Gantt. |
-| **Presupuesto y curva S** | `Wiki: 06b-Presupuesto-Curva-S` | Presupuesto detallado con reservas de contingencia y gestión, integrado con tabla y gráfico de Curva S. |
-| **Aplicación normativa (Selección Pareto)** | `Wiki: 07a-Aplicación-Normativa` | Selección justificada de mínimo 3 procesos críticos que puedan representar la causa raíz de fallos. |
-| **Caracterización de procesos normativos** | `Wiki: 07c-Proceso-Nombre`, `07d-...` (copiados de `07b`) | Caracterización exhaustiva por proceso seleccionado con citas textuales de ISO 12207 y CMMI, más narrativa de implementación. |
-| **Plan de Gestión del Proyecto (PMP)** | `Wiki: 08a-PMP` | Documento consolidado que articula los Pasos 1 al 7 bajo la estructura formal de la ISO 16326:2009. |
-| **Contrato del proyecto** | `Wiki: 08b-Contrato` | Contrato formal adaptado al dominio de accesibilidad, incluyendo cláusulas de alcance, entregables, riesgos y penalizaciones. |
+| **Presupuesto y curva S** | Wiki: [[06b-Presupuesto-Curva-S]] | Presupuesto detallado con reservas de contingencia y gestión, integrado con tabla y gráfico de Curva S. |
+| **Aplicación normativa (Selección Pareto)** | Wiki: [[07a-Aplicación-Normativa]] | Selección justificada de mínimo 3 procesos críticos que puedan representar la causa raíz de fallos. |
+| **Caracterización de procesos normativos** | Wiki: [[07c-Proceso-Nombre]], `07d-...` (copiados de `07b`) | Caracterización exhaustiva por proceso seleccionado con citas textuales de ISO 12207 y CMMI, más narrativa de implementación. |
+| **Plan de Gestión del Proyecto (PMP)** | Wiki: [[08a-PMP]] | Documento consolidado que articula los Pasos 1 al 7 bajo la estructura formal de la ISO 16326:2009. |
+| **Contrato del proyecto** | Wiki: [[08b-Contrato]] | Contrato formal adaptado al dominio de accesibilidad, incluyendo cláusulas de alcance, entregables, riesgos y penalizaciones. |
 
 ---
