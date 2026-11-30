@@ -16,8 +16,7 @@ cada actor para que se cumpla la necesidad de negocio._
 |Requiere utilizar la herramienta desde diferentes dispositivos y entornos tecnológicos, manteniendo una experiencia de uso accesible, comprensible y consistente. |**N-03**|
 |Necesita que la información personal y los documentos utilizados durante sus actividades sean tratados de manera segura y respetando su privacidad.     | **N-04**|
 
-
-***
+****
 
 ## **Administrador del sistema** 
 
@@ -30,7 +29,29 @@ cada actor para que se cumpla la necesidad de negocio._
 |Necesita mantener información organizada sobre los cambios realizados en el sistema y comunicar a los usuarios las modificaciones que puedan influir en su experiencia de utilización. |**N-05 y N-06**| 
 |Requiere proteger las funciones administrativas de la plataforma, garantizando que únicamente las personas autorizadas puedan acceder a ellas. |**N-04 y N-05**| 
 
+****
 
+## **Instituciones educativas, bibliotecas y organizaciones no gubernamentales** 
+
+| Necesidad | Relacionada con (necesidad de negocio) |
+|---|---|
+|Necesitan contribuir a que las personas con discapacidad visual puedan acceder a los materiales educativos, informativos y documentales disponibles en sus respectivos entornos. |**N-01**|
+|Requieren alternativas tecnológicas que faciliten la inclusión de personas con discapacidad visual en sus actividades, disminuyendo las dificultades que enfrentan al interactuar con información escrita.| **N-01 y N-02**| 
+|Necesitan que las herramientas de accesibilidad puedan adaptarse a las condiciones tecnológicas de sus comunidades, favoreciendo su utilización en diferentes dispositivos y junto con tecnologías de asistencia. |**N-02 y N-03**|
+|Requieren disponer de mecanismos que les permitan comunicar las dificultades y necesidades identificadas durante el acompañamiento a sus usuarios, de manera que estas puedan ser consideradas en el mejoramiento de la solución. |**N-05 y N-06**| 
+ 
+****
+
+## **Desarrolladores de software** 
+
+| Necesidad | Relacionada con (necesidad de negocio) |
+|---|---|
+|Necesitan contar con una estructura tecnológica que facilite la construcción, organización y evolución de los diferentes componentes de la aplicación, evitando que la incorporación de nuevas funcionalidades limite el mantenimiento del software. |**N-06**|
+|Requieren integrar adecuadamente los diferentes componentes tecnológicos involucrados en el procesamiento de documentos, la interpretación de contenidos, la generación de audio y la interacción con dispositivos de asistencia.| **N-02, N-03 y N-06**|
+|Necesitan disponer de un registro estructurado de las versiones y actualizaciones aplicadas en la plataforma, que facilite el seguimiento de cambios y el mantenimiento del software.| **N-06**|
+|Requieren que las modificaciones y mejoras de la aplicación puedan incorporarse de manera controlada, procurando conservar la estabilidad y disponibilidad de sus funcionalidades. |**N-04 y N-06**|
+|Necesitan disponer de criterios verificables que permitan evaluar el rendimiento, la seguridad, la compatibilidad y la confiabilidad de la solución durante su desarrollo y mantenimiento. |**N-03, N-04 y N-06**|
+ 
 
 > Los requisitos funcionales y no funcionales (desglose de estas
 > necesidades) se gestionan como **Issues**: cada módulo es un issue padre
