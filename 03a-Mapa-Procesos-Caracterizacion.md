@@ -226,6 +226,7 @@ Elabore un diagrama (herramienta libre) que muestre los tres tipos de procesos y
 
 <!-- Arrastra aquí la imagen del mapa de procesos -->
 
-![alt](url)
+
+<img width="1080" height="1220" alt="mermaid-diagram-2026-12-03-092244" src="https://github.com/user-attachments/assets/0c9c46d8-130d-4f9f-a36a-7c2d4ad37ad1" />
 
 
