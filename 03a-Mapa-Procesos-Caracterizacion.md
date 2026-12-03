@@ -16,6 +16,8 @@ En resumen:
 
 ## 2. Selección y tailoring de procesos
 
+
+
 De los procesos del ciclo de vida de la **ISO/IEC/IEEE 12207:2017**, seleccione los pertinentes al alcance del proyecto, clasificándolos en las tres categorías anteriores, y justifique brevemente por qué se incluye cada uno (*tailoring*). No es necesario citar textualmente ninguna cláusula en este paso — eso solo aplica al Paso 7.
 
 ## 3. Molde de caracterización (copiar y pegar por cada proceso)
@@ -223,3 +225,7 @@ Recursos: Panel de administración, canal de feedback accesible, pipeline de des
 Elabore un diagrama (herramienta libre) que muestre los tres tipos de procesos y su relación entre sí, y arrástrelo directamente a este editor — GitHub lo sube y genera el enlace automáticamente.
 
 <!-- Arrastra aquí la imagen del mapa de procesos -->
+
+![alt](url)
+
+
