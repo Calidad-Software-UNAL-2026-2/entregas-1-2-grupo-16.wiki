@@ -8,7 +8,10 @@ Identifique qué procesos del ciclo de vida del proyecto (caracterizados en [[03
 
 | Proceso del ciclo de vida | ¿Está involucrado en la gestión de requisitos de calidad? (Cuál/Cuáles Requisitos) | Cómo se involucra |
 |---|---|---|
-| | | |
+| Análisis de Negocio | Sí, [RNF-06] Nivel de usabilidad aceptable en escala SUS | Establece métricas meta de satisfacción dentro de los objetivos estratégicos |
+| Gestión de la Calidad | Sí, [RNF-01] Tiempo máximo de carga e inicio de lectura, [RNF-02] Tiempo de generación de contextualización sin bloqueo, [RNF-03] Latencia máxima de sincronización con línea Braille, [RNF-06] Nivel de usabilidad aceptable en escala SUS, [RNF-08] Disponibilidad continua del servicio del 99.5%, , [RNF-13] Encriptación y privacidad de documentos y datos de usuario | Establece las reglas y umbrales de calidad no negociables que gobiernan el proyecto |
+| Gestión de la Infraestructura | Sí, [RNF-11] Consistencia funcional multiplataforma y multidispositivo | Asegura el correcto funcionamiento de la aplicación en diferentes plataformas y dispositivos|
+| |||
 
 ### 1.2 Procesos vs. riesgos
 
