@@ -1,8 +1,8 @@
 ## 1. Identificación del proceso
 
-- **Nombre del proceso:**
-- **Relacionado con (de la tabla de selección de 07a):** Calidad / Riesgos / Ruta crítica
-- **Justificación de la selección:** _(la misma que quedó registrada en la tabla consolidada de 07a)_
+- **Nombre del proceso:** Validación
+- **Relacionado con (de la tabla de selección de 07a):** Calidad
+- **Justificación de la selección:** Es importante evaluar si el software que se construyó cumple con su objetivo, de lo contrario no será de utilidad para el usuario final ni resolverá los problemas que pretendía resolver en un inicio
 
 ## 2. Caracterización según ISO/IEC/IEEE 12207:2017
 
