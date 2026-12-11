@@ -42,6 +42,6 @@ A partir de las tres tablas anteriores, seleccione un mínimo de tres (3) proces
 |---|---|---|
 |Escoger|---|---|
 |Escoger|---|---|
-| Gestión de la calidad | Calidad | Se asegura que todos los ítems de calidad se cumplan a cabalidad. Cualquiera de ellos que falle provocaría una mala percepción del cliente y puede llegar a ser crítico para la seguridad de los usuarios |
+| Validación | Calidad | Es importante evaluar si el software que se construyó cumple con su objetivo, de lo contrario no será de utilidad para el usuario final ni resolverá los problemas que pretendía resolver en un inicio |
 
 > Por cada proceso de esta tabla, cree una página de caracterización a partir del molde [[07b-Molde-Caracterizacion-Proceso]] — cree una página nueva (Wiki → New Page) con el nombre `07c-Proceso-<Nombre>` (luego `07d-Proceso-<Nombre>`, y así sucesivamente) y copie en ella el contenido del molde y enlácela desde esta tabla y desde `_Sidebar.md`.
