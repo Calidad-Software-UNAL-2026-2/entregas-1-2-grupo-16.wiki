@@ -1,6 +1,6 @@
 # Paso 7c — Caracterización de Proceso: Definición de Requisitos del Sistema/Software
 
-**Responsable del ejercicio:** Daniel [Apellido]
+**Responsable del ejercicio: Santiago Castro** 
 
 ---
 
