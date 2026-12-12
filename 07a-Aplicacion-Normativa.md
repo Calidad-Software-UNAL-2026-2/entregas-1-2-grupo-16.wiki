@@ -30,18 +30,40 @@ Identifique qué procesos del ciclo de vida del proyecto (caracterizados en [[03
 
 ### 1.3 Procesos vs. ruta crítica del cronograma
 
+<!-- AJUSTAR: reemplaza cada [ACT-XX] por los issues reales con label ruta-critica de tu Project, y confirma que esos procesos existen en tu 03a. Si una actividad crítica no pertenece a ninguno de estos procesos, agrega la fila. -->
+
 | Proceso del ciclo de vida | ¿Está involucrado en la ruta crítica del cronograma? (Cuál/Cuáles Actividades) | Cómo se involucra |
 |---|---|---|
-| | | |
+| Definición de Requisitos del Sistema/Software | Sí, [ACT-XX] | Es el inicio de la cadena: sus salidas (línea base de RF y RNF) son predecesoras de arquitectura, diseño y construcción. Un retraso en cerrar ambigüedades como la de RSG-14 desplaza toda la ruta. |
+| Definición de la Arquitectura | Sí, [ACT-XX] | Fija la estructura modular (RNF-15) de la que dependen el diseño y la integración de OCR, voz y Braille. |
+| Definición del Diseño | Sí, [ACT-XX] | Detalla la interfaz accesible y los módulos; sin diseño aprobado no se puede iniciar la construcción. |
+| Implementación | Sí, [ACT-XX] | Concentra el mayor esfuerzo estimado y la mayor incertidumbre (RSG-12, subestimación de OCR e IA). |
+| Verificación | Sí, [ACT-XX] | Comprueba los RNF medibles (RNF-01, 02, 03, 08) antes de pasar a usuarios; los hallazgos generan retrabajo sobre la ruta. |
+| Validación | Sí, [ACT-XX] | Cierra la ruta: depende de contar con usuarios con discapacidad visual (RSG-07) y de alcanzar SUS mayor a 68 (RNF-06). |
 
 ## 2. Selección consolidada (mínimo 3, principio de Pareto)
 
-A partir de las tres tablas anteriores, seleccione un mínimo de tres (3) procesos que podrían representar la causa raíz de un posible fallo de calidad, cronograma o riesgo.
+A partir de las tres tablas anteriores, se seleccionaron tres (3) procesos que podrían representar la causa raíz de un posible fallo de calidad, cronograma o riesgo.
 
 | Proceso | Relacionado con (calidad / riesgos / ruta crítica) | Justificación de la selección |
 |---|---|---|
-|Escoger|---|---|
-|Escoger|---|---|
-| Validación | Calidad | Es importante evaluar si el software que se construyó cumple con su objetivo, de lo contrario no será de utilidad para el usuario final ni resolverá los problemas que pretendía resolver en un inicio |
+| Definición de Requisitos del Sistema/Software | Calidad y riesgos | Es el proceso con más requisitos de calidad asociados: interviene en los 16 RNF, el 36 % de las relaciones de la tabla 1.1. Además es la raíz de dos riesgos: la ambigüedad entre 3 s y 2 s (RSG-14) y el crecimiento de alcance (RSG-11). Un error aquí se propaga a diseño, verificación y validación, y es la actividad que abre la ruta crítica. |
+| Gestión de Riesgos | Riesgos y cronograma | Es el único proceso que cubre los 16 riesgos del registro (tabla 1.2). Si falla, los cinco riesgos críticos (RSG-01, RSG-03, RSG-07, RSG-12 y RSG-14) se materializan sin tratamiento, y el Registro de Riesgos es la base de las reservas de contingencia del cronograma y el presupuesto. |
+| Validación | Calidad | Es importante evaluar si el software que se construyó cumple con su objetivo, de lo contrario no será de utilidad para el usuario final ni resolverá los problemas que pretendía resolver en un inicio. Es el único proceso que contrasta el producto con usuarios reales (RNF-06 de usabilidad SUS y RNF-10 de pruebas de estrés), depende de un riesgo crítico (RSG-07) y cierra la ruta crítica; un fallo aquí se detecta tarde, cuando corregir es más costoso. |
 
-> Por cada proceso de esta tabla, cree una página de caracterización a partir del molde [[07b-Molde-Caracterizacion-Proceso]] — cree una página nueva (Wiki → New Page) con el nombre `07c-Proceso-<Nombre>` (luego `07d-Proceso-<Nombre>`, y así sucesivamente) y copie en ella el contenido del molde y enlácela desde esta tabla y desde `_Sidebar.md`.
+### 2.1 Análisis de Pareto (relaciones proceso–RNF de la tabla 1.1)
+
+| Proceso | RNF asociados | % | % acumulado |
+|---|---|---|---|
+| Definición de Requisitos del Sistema/Software | 16 | 36,4 % | 36,4 % |
+| Gestión de la Calidad | 6 | 13,6 % | 50,0 % |
+| Medición | 5 | 11,4 % | 61,4 % |
+| Verificación | 5 | 11,4 % | 72,7 % |
+| Definición del Diseño | 3 | 6,8 % | 79,5 % |
+| Definición de Necesidades y Requisitos de los Interesados | 2 | 4,5 % | 84,1 % |
+| Validación | 2 | 4,5 % | 88,6 % |
+| Análisis de Negocio, Gestión de la Infraestructura, Definición de la Arquitectura, Transición y Mantenimiento | 1 cada uno | 11,4 % | 100 % |
+
+Cinco de los doce procesos concentran cerca del 80 % de las relaciones con requisitos de calidad. El proceso de requisitos es el primero con diferencia. Gestión de Riesgos se selecciona por la tabla 1.2 (cubre el 100 % de los riesgos) y Validación por su papel en la ruta crítica y en los riesgos críticos, aunque por conteo de RNF no está entre los cinco primeros.
+
+> Por cada proceso de esta tabla se crea una página de caracterización a partir del molde [[07b-Molde-Caracterizacion-Proceso]]: [[07c-Proceso-Validacion]], [[07d-Proceso-Definicion-Requisitos]] y [[07e-Proceso-Gestion-Riesgos]], enlazadas desde esta tabla y desde `_Sidebar.md`.
