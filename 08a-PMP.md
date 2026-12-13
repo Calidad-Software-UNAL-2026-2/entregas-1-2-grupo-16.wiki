@@ -69,10 +69,10 @@ El proyecto se sustenta en los siguientes estándares, marcos metodológicos y d
 #### 3.1 Estructura organizacional, roles y responsabilidades
 El equipo está conformado por cinco profesionales con responsabilidades técnicas y de gestión claramente delimitadas (CMMI GP 2.4):
 * **Santiago Castro Herrera (Gerente de Proyecto y Calidad/Accesibilidad):** Coordina la planificación global, lidera el proceso de Gestión de Riesgos, supervisa el cumplimiento de WCAG 2.1 AA y la evaluación SUS.
-* **Samuel [Apellido] (Líder de Estimación, Métricas y Presupuesto):** Responsable de la estimación de esfuerzo (FPA y Planning Poker), estructuración del cronograma PERT/Ruta Crítica, presupuesto y seguimiento de la Curva S.
-* **Daniel [Apellido] (Líder de Ingeniería de Requisitos y Análisis de Negocio):** Coordina la elicitación, trazabilidad y control de cambios de los 38 RF y 16 RNF, así como el diseño de interfaces de usuario accesibles.
-* **Santiago [Apellido 2] (Arquitecto de Software e Integración Braille/PLN):** Diseña la arquitectura modular en Python y lidera la integración con `BRLTTY`, `louis` y los servicios de IA/PLN.
-* **Juan José [Apellido] (Líder de Verificación, Validación y Pruebas):** Dirige las pruebas unitarias, de estrés y las sesiones de validación en campo con usuarios finales con discapacidad visual.
+* **Samuel Ramirez Muñoz (Líder de Estimación, Métricas y Presupuesto):** Responsable de la estimación de esfuerzo (FPA y Planning Poker), estructuración del cronograma PERT/Ruta Crítica, presupuesto y seguimiento de la Curva S.
+* **Daniel Vasquez Montiel (Líder de Ingeniería de Requisitos y Análisis de Negocio):** Coordina la elicitación, trazabilidad y control de cambios de los 38 RF y 16 RNF, así como el diseño de interfaces de usuario accesibles.
+* **Santiago Duque Carmona (Arquitecto de Software e Integración Braille/PLN):** Diseña la arquitectura modular en Python y lidera la integración con `BRLTTY`, `louis` y los servicios de IA/PLN.
+* **Juan José (Líder de Verificación, Validación y Pruebas):** Dirige las pruebas unitarias, de estrés y las sesiones de validación en campo con usuarios finales con discapacidad visual.
 
 #### 3.2 Interesados externos e interfaces organizacionales
 Se identifican cuatro grupos de interesados externos clave: (i) **Usuarios finales con discapacidad visual y sordoceguera**; (ii) **Administradores del sistema**; (iii) **Instituciones educativas, bibliotecas y ONG**; y (iv) **El Comité Evaluador / Cliente académico** (docente y monitor del curso, quienes actúan como contraparte contractual y aclaran dudas funcionales).
