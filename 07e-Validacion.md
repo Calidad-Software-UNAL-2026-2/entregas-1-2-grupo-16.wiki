@@ -1,6 +1,6 @@
 # Paso 7e — Caracterización de Proceso: Validación
 
-**Responsable del ejercicio: Samuel y Santiago Castro** 
+**Responsable del ejercicio: Keinner Santiago Duque Carmona** 
 
 ---
 
