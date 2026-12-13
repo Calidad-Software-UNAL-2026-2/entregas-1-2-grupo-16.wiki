@@ -8,9 +8,9 @@
 
 ## 0. Disparo
 
-- **Proceso crítico elegido y por qué:** _(nombre del proceso, enlace a su página de KPI `E2-03b-KPI-<Proceso>` o la que corresponda, y razón de la elección)_
+- **Proceso crítico elegido y por qué:** Gestión de Riesgos ([[E2-03d-KPI-Gestion-Riesgos]]). Se eligió porque este proceso cubre el 100 % de los 16 riesgos identificados del proyecto ([RSG-01] a [RSG-16]), incluyendo los cinco riesgos críticos que amenazan directamente la ruta crítica, la calidad accesible y la reserva de contingencia del presupuesto ($22.061.403 COP). Si el monitoreo y tratamiento de riesgos falla durante la ejecución, los problemas técnicos y de validación se materializan sin contención.
 - **Momento del cronograma en que ocurre:** _(hito o actividad, con su número `#NN`)_
-- **KPI que cruzó su umbral de alerta:** _(nombre del KPI, tal como aparece en la página de KPI del proceso)_
+- **KPI que cruzó su umbral de alerta:** Tasa de cumplimiento oportuno de acciones de mitigación de riesgos críticos y altos (definido en [[E2-03d-KPI-Gestion-Riesgos]]).
 - **Qué pasó:** _(narrativa de la situación)_
 - **Valor observado del KPI (línea base del ciclo):**
 - **Umbral de alerta del KPI:**
