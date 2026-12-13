@@ -13,7 +13,7 @@
 
 **Estándar de referencia:** ISO/IEC/IEEE 16326:2009 (*Systems and software engineering — Life cycle processes — Project management*)  
 **Proyecto:** ScreenReader — Sistema de Lectura Accesible, Contextualización por IA y Soporte Braille  
-**Equipo ejecutor:** Santiago Castro Herrera, Samuel [Apellido], Daniel [Apellido], Santiago [Apellido 2], Juan José [Apellido]
+**Equipo ejecutor:** Santiago Castro Herrera, Samuel Ramirez Muñoz, Daniel Vasquez Montiel, Santiago Duque Carmona, Juan José
 
 ---
 
