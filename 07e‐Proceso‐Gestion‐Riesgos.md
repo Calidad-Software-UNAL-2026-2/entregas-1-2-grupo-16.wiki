@@ -1,4 +1,4 @@
-# Paso 7d — Caracterización de Proceso: Gestión de Riesgos
+# Paso 7e — Caracterización de Proceso: Gestión de Riesgos
 
 **Responsable del ejercicio:** Santiago Castro
 
