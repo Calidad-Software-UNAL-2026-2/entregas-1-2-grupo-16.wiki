@@ -1,20 +1,11 @@
-# Paso 8.3 — Contrato
 
-_Seguir la forma y estructura explicada en clase. Adaptar cláusulas de
-alcance, penalizaciones y entregables a los riesgos y dominio ya
-identificados (no dejarlo genérico — eso es lo que distingue el nivel
-Sobresaliente/Excelente en la matriz de niveles)._
-
-## Cláusulas
-
-_(desarrollar según lo visto en clase)_
 # Paso 8.3 — Contrato de Prestación de Servicios de Desarrollo de Software
 
 **CONTRATO DE DESARROLLO DE SOFTWARE Y LICENCIAMIENTO DE SOLUCIÓN ASISTIVA N.º SR-2026-01**
 
 Entre los suscritos, a saber:
 1. **EL CONTRATANTE:** **Red de Instituciones Educativas y Bibliotecas Inclusivas / Comité Evaluador del Proyecto ScreenReader**, entidad representada para efectos del presente acuerdo por el **Comité Evaluador de Calidad de Software (UNAL)**, quien en adelante se denominará **EL CONTRATANTE**; y
-2. **EL CONTRATISTA:** **Consultora Grupo 16 — Ingeniería de Software Accesible**, equipo integrado por **Santiago Castro Herrera**, **Samuel [Apellido]**, **Daniel [Apellido]**, **Santiago [Apellido 2]** y **Juan José [Apellido]**, quienes actúan de manera conjunta y solidaria y en adelante se denominarán **EL CONTRATISTA**;
+2. **EL CONTRATISTA:** **Consultora Grupo 16 — Ingeniería de Software Accesible**, equipo integrado por **Santiago Castro Herrera**, **Samuel Ramirez Muñoz**, **Daniel Vasquez Montiel**, **Santiago Duque Carmona** y **Juan José**, quienes actúan de manera conjunta y solidaria y en adelante se denominarán **EL CONTRATISTA**;
 
 Hemos acordado celebrar el presente **Contrato de Desarrollo de Software**, previas las siguientes consideraciones:
 * Que **EL CONTRATANTE** requiere una solución tecnológica multiplataforma que elimine las barreras de acceso a la información digital para personas con discapacidad visual y sordoceguera.
