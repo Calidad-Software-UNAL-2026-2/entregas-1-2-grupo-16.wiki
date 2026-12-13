@@ -14,9 +14,9 @@ Registren aquí el reparto antes de empezar.
 |---|---|
 | Santiago Castro | Paso 5 — gestión de riesgos |
 | Samuel Ramirez | Paso 6 — estimación, cronograma y presupuesto |
-| Daniel Vasquez | Paso 7 — proceso 1: |
-| Santiago Duque | Paso 7 — proceso 2: |
-| Juan Jose Arango | Paso 7 — proceso 3: |
+| Daniel Vasquez | Paso 7 — proceso 1: Validación |
+| Santiago Duque | Paso 7 — proceso 2: Definición de Requisitos del Sistema/Software |
+| Juan Jose Arango | Paso 7 — proceso 3: Gestión de Riesgos |
 
 ## Estado de la entrega
 
