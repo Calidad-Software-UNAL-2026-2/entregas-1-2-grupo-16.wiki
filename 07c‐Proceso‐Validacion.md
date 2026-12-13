@@ -1,4 +1,4 @@
-# Paso 7e — Caracterización de Proceso: Validación
+# 07c‐Proceso‐Validacion
 
 **Responsable del ejercicio: Keinner Santiago Duque Carmona** 
 
