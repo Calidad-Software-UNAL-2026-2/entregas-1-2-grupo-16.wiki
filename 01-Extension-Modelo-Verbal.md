@@ -33,3 +33,4 @@ La contextualización generada deberá presentar de manera clara, breve y compre
 Se escogió esta funcionalidad porque las personas con discapacidad visual pueden tener dificultades para identificar rápidamente la temática y estructura de un documento antes de comenzar su lectura. Al incorporar una contextualización previa, ScreenReader permitirá que los usuarios conozcan de qué trata el contenido, tengan una orientación inicial y puedan decidir si desean escuchar el documento completo o no. De esta manera, se mejora la experiencia de navegación y comprensión de la información, aprovechando las capacidades de la inteligencia artificial.
 
 <!-- Revisado  ✅ -->
+<!-- Revisión  Correcta Juan José -->
