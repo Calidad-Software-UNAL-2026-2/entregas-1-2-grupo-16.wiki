@@ -106,3 +106,5 @@ El resultado (87,5 %) sacó al proceso de la zona de alerta, pero **no alcanzó 
 | **Acciones** | Aplicar la regla de holgura de 5 días hábiles a todas las mitigaciones con dependencia externa; crear una fecha de "confirmación del tercero" a mitad del plazo; si el tercero no confirma en esa fecha, activar de inmediato el plan de contingencia (por ejemplo, la segunda institución aliada para `[RSG-07]`). |
 | **Cuándo** | Durante `[ACT-16]` y `[ACT-18]`, que es donde se concentran las dependencias externas (usuarios para las pruebas). |
 | **Cómo se verifica** | Medir KPI-1 de [[E2-03d-KPI-Gestion-Riesgos]] al cierre de `[ACT-18]` y compararlo con la línea base de 87,5 % y con la meta del 90 %. |
+
+<!-- Revisado  ✅ -->
