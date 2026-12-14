@@ -1,19 +1,8 @@
 # Paso 8.2 — Plan de Gestión del Proyecto (PMP)
 
-> **Esta página es, junto con el contrato, el artefacto de mayor peso en la calificación de la entrega** (ver rúbrica, Componente A — 1.3, y Componente B — 1.4). No se acepta como PMP una lista de enlaces a otras páginas de la wiki. El PMP es un documento propio, redactado, que demuestra dominio integral del proyecto.
-
-## Qué deben hacer, exactamente
-
-1. **Consultar directamente la norma ISO/IEC/IEEE 16326:2009** (o la estructura equivalente vista en clase) e identificar cuáles son sus secciones/apartados. Esto lo hace el equipo — no está resuelto en esta plantilla ni en ninguna otra página del repositorio.
-2. Por cada sección de la norma, **identificar qué parte del trabajo ya desarrollado en los Pasos 1 a 7 la cubre**. Es normal que una sola sección de la norma se cubra con información repartida en varias páginas de wiki, varios Issues o una vista del Project — el trabajo de este paso es precisamente hacer esa síntesis.
-3. **Redactar, para cada sección de la norma, un resumen narrativo propio** (no copiar/pegar el contenido literal de otras páginas) que explique cómo el proyecto la satisface, y enlazar a la wiki/Issue/Project correspondiente **solo como referencia para quien quiera profundizar en el detalle completo**.
-4. Si alguna sección de la norma **no tiene contenido del proyecto que la cubra** (P.D. Son varias), declárenlo explícitamente como una brecha (no la omitan ni la oculten).
-
-# Paso 8.2 — Plan de Gestión del Proyecto (PMP)
-
 **Estándar de referencia:** ISO/IEC/IEEE 16326:2009 (*Systems and software engineering — Life cycle processes — Project management*)  
 **Proyecto:** ScreenReader — Sistema de Lectura Accesible, Contextualización por IA y Soporte Braille  
-**Equipo ejecutor:** Santiago Castro Herrera, Samuel Ramirez Muñoz, Daniel Vasquez Montiel, Santiago Duque Carmona, Juan José
+**Equipo ejecutor:** Santiago Castro Herrera, Samuel Ramirez Muñoz, Daniel Vasquez Montiel, Santiago Duque Carmona, Juan José Arango
 
 ---
 
@@ -72,7 +61,7 @@ El equipo está conformado por cinco profesionales con responsabilidades técnic
 * **Samuel Ramirez Muñoz (Líder de Estimación, Métricas y Presupuesto):** Responsable de la estimación de esfuerzo (FPA y Planning Poker), estructuración del cronograma PERT/Ruta Crítica, presupuesto y seguimiento de la Curva S.
 * **Daniel Vasquez Montiel (Líder de Ingeniería de Requisitos y Análisis de Negocio):** Coordina la elicitación, trazabilidad y control de cambios de los 38 RF y 16 RNF, así como el diseño de interfaces de usuario accesibles.
 * **Santiago Duque Carmona (Arquitecto de Software e Integración Braille/PLN):** Diseña la arquitectura modular en Python y lidera la integración con `BRLTTY`, `louis` y los servicios de IA/PLN.
-* **Juan José (Líder de Verificación, Validación y Pruebas):** Dirige las pruebas unitarias, de estrés y las sesiones de validación en campo con usuarios finales con discapacidad visual.
+* **Juan José Arango(Líder de Verificación, Validación y Pruebas):** Dirige las pruebas unitarias, de estrés y las sesiones de validación en campo con usuarios finales con discapacidad visual.
 
 #### 3.2 Interesados externos e interfaces organizacionales
 Se identifican cuatro grupos de interesados externos clave: (i) **Usuarios finales con discapacidad visual y sordoceguera**; (ii) **Administradores del sistema**; (iii) **Instituciones educativas, bibliotecas y ONG**; y (iv) **El Comité Evaluador / Cliente académico** (docente y monitor del curso, quienes actúan como contraparte contractual y aclaran dudas funcionales).
@@ -107,7 +96,7 @@ La EDT descompone el proyecto en paquetes de trabajo manejables organizados por 
 
 #### 5.2 Cronograma, ruta crítica e hitos
 Mediante estimación PERT (tiempos optimista, más probable y pesimista) se programaron las actividades del proyecto en la vista *Roadmap* de GitHub Projects. La **ruta crítica** atraviesa secuencialmente la aprobación de la línea base de requisitos, el diseño de arquitectura modular, el desarrollo de las tres iteraciones técnicas (énfasis en OCR/TTS, integración Braille y motor IA), las pruebas de estrés de rendimiento y la validación final con usuarios con discapacidad visual.
-* **Referencias detalladas:** GitHub Project (*vista Roadmap*), Issues `[ACT-XX]`.
+* **Referencias detalladas:** GitHub Project (*vista Roadmap*), Issues [ACT-07] a [ACT-16] y [ACT-18].
 
 #### 5.3 Presupuesto y Curva S
 El presupuesto consolidado del proyecto asciende a **$98.793.403,0 COP**, distribuido a lo largo de 5 meses de ejecución efectiva según la **Curva S** acumulada:
