@@ -276,3 +276,5 @@ El detalle completo de cada riesgo está en los Issues [RSG-XX].
 <!-- Revisado  ✅ -->
 
 <!-- Revisión completa -->
+
+<!-- Revisión  Correcta Juan José -->
