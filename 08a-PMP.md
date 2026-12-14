@@ -2,7 +2,7 @@
 
 **Estándar de referencia:** ISO/IEC/IEEE 16326:2009 (*Systems and software engineering — Life cycle processes — Project management*)  
 **Proyecto:** ScreenReader — Sistema de Lectura Accesible, Contextualización por IA y Soporte Braille  
-**Equipo ejecutor:** Santiago Castro Herrera, Samuel Ramirez Muñoz, Daniel Vasquez Montiel, Santiago Duque Carmona, Juan José [Apellido]
+**Equipo ejecutor:** Santiago Castro Herrera, Samuel Ramirez Muñoz, Daniel Vasquez Montiel, Santiago Duque Carmona, Juan José Arango
 
 ---
 
@@ -61,7 +61,7 @@ El equipo está conformado por cinco profesionales con responsabilidades técnic
 - **Samuel Ramirez Muñoz (Líder de Estimación, Métricas y Presupuesto):** Responsable de la estimación de esfuerzo (FPA y Planning Poker), estructuración del cronograma PERT/Ruta Crítica, presupuesto y seguimiento de la Curva S.
 - **Daniel Vasquez Montiel (Líder de Ingeniería de Requisitos y Análisis de Negocio):** Coordina la elicitación, trazabilidad y control de cambios de los 38 RF y 16 RNF, así como el diseño de interfaces de usuario accesibles.
 - **Santiago Duque Carmona (Arquitecto de Software e Integración Braille/PLN):** Diseña la arquitectura modular en Python y lidera la integración con `BRLTTY`, `louis` y los servicios de IA/PLN.
-- **Juan José [Apellido] (Líder de Verificación, Validación y Pruebas):** Dirige las pruebas unitarias, de estrés y las sesiones de validación en campo con usuarios finales con discapacidad visual.
+- **Juan José Arango (Líder de Verificación, Validación y Pruebas):** Dirige las pruebas unitarias, de estrés y las sesiones de validación en campo con usuarios finales con discapacidad visual.
 
 #### 3.2 Interesados externos e interfaces organizacionales
 Se identifican cuatro grupos de interesados externos clave: (i) **Usuarios finales con discapacidad visual y sordoceguera**; (ii) **Administradores del sistema**; (iii) **Instituciones educativas, bibliotecas y ONG**; y (iv) **El Comité Evaluador / Cliente académico** (docente y monitor del curso, quienes actúan como contraparte contractual y aclaran dudas funcionales).
