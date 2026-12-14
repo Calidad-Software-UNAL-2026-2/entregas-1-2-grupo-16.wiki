@@ -20,7 +20,7 @@
 
 ### 1.1 Diagrama de Ishikawa
 
-*(Nota: Inserte aquí la imagen PNG del diagrama de espina de pescado elaborado en Draw.io, Canva o Lucidchart arrastrándola al editor de la wiki).*
+<img width="1800" height="900" alt="ishikawa-pdca" src="https://github.com/user-attachments/assets/c431beb6-3636-45d2-8b92-4e7b9b59f541" />
 
 | Categoría | Causa | Explicación |
 |---|---|---|
