@@ -72,4 +72,4 @@ Como mínimo **una medida de la ISO/IEC 25022:2016 por característica seleccion
 
 <!-- Revisado  ✅ -->
 
-<!-- Revisión completa -->
+<!-- Revisión completa -->  
