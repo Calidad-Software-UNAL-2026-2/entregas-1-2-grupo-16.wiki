@@ -108,3 +108,5 @@ El resultado (87,5 %) sacó al proceso de la zona de alerta, pero **no alcanzó 
 | **Cómo se verifica** | Medir KPI-1 de [[E2-03d-KPI-Gestion-Riesgos]] al cierre de `[ACT-18]` y compararlo con la línea base de 87,5 % y con la meta del 90 %. |
 
 <!-- Revisado  ✅ -->
+
+<!-- Revisión completa -->
