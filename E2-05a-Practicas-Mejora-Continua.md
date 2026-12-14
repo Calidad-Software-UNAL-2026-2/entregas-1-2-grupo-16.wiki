@@ -217,4 +217,4 @@ Estas prácticas deben quedar reflejadas en la actualización del PMP ([[08a-PMP
 
 <!-- Revisión completa -->
 
-<!-- Revisión  Correcta Juan José -->
+<!-- Revisión  Correcta Juan José -->  
