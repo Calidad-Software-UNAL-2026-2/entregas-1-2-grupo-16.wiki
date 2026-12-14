@@ -7,7 +7,7 @@
 ## 1. Identificación del proceso
 
 - **Proceso:** Gestión de Riesgos (*Risk Management* — ISO/IEC/IEEE 12207:2017, cláusula 6.3.4 / CMMI RSKM)
-- **Caracterización en la Entrega 1:** [[07e-Gestion-Riesgos]]
+- **Caracterización en la Entrega 1:** [[07e-Proceso-Gestion-Riesgos]]
 - **Por qué fue crítico:** De acuerdo con [[07a-Aplicacion-Normativa]], este proceso impacta simultáneamente **Calidad, Riesgos y Ruta crítica**. Es el único proceso que cubre el 100 % de los 16 riesgos identificados del proyecto (`[RSG-01]` a `[RSG-16]`), incluidos los cinco riesgos críticos (`[RSG-01]` fallo de OCR en escaneados, `[RSG-03]` incumplimiento de latencia menor a 3 segundos, `[RSG-07]` falta de usuarios con discapacidad visual en pruebas, `[RSG-12]` subestimación de esfuerzo de OCR/IA y `[RSG-14]` ambigüedad de requisitos 3 s vs. 2 s). Si el monitoreo y tratamiento de riesgos falla, dichos eventos se materializarían sin contención, afectando la calidad accesible de **ScreenReader**, desplazando actividades de la ruta crítica (`[ACT-12]`, `[ACT-13]`, `[ACT-14]`, `[ACT-16]`, `[ACT-18]`) y comprometiendo la reserva de contingencia de $22.061.403 COP.
 
 ---
