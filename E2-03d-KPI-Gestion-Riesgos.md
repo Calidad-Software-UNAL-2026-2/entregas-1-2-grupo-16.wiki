@@ -68,3 +68,5 @@ Las preguntas se derivan de lo que hizo crítico al proceso en la Entrega 1: los
 <!-- Revisado  ✅ -->
 
 <!-- Revisión completa hasta 3d -->
+
+<!-- Revisión  Correcta Juan José -->
