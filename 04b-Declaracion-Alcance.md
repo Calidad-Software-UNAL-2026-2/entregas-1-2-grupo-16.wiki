@@ -90,4 +90,4 @@ La siguiente tabla constituye el índice maestro consolidado de todos los artefa
 | **Plan de Gestión del Proyecto (PMP)** | Wiki: [[08a-PMP]] | Documento consolidado que articula los Pasos 1 al 7 bajo la estructura formal de la ISO 16326:2009. |
 | **Contrato del proyecto** | Wiki: [[08b-Contrato]] | Contrato formal adaptado al dominio de accesibilidad, incluyendo cláusulas de alcance, entregables, riesgos y penalizaciones. |
 
----
+---   
