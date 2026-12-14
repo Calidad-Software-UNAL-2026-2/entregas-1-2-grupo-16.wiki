@@ -2,7 +2,19 @@
 
 **Estándar de referencia:** ISO/IEC/IEEE 16326:2009 (*Systems and software engineering — Life cycle processes — Project management*)  
 **Proyecto:** ScreenReader — Sistema de Lectura Accesible, Contextualización por IA y Soporte Braille  
-**Equipo ejecutor:** Santiago Castro Herrera, Samuel Ramirez Muñoz, Daniel Vasquez Montiel, Santiago Duque Carmona, Juan José Arango
+**Equipo ejecutor:** Santiago Castro Herrera, Samuel Ramirez Muñoz, Daniel Vasquez Montiel, Santiago Duque Carmona, Juan José Arango  
+**Versión vigente:** 2.0 (Entrega 2 — plan de calidad y mejora continua)
+
+---
+
+## Historial de revisiones
+
+| Versión | Fecha | Secciones que cambiaron | Por qué |
+|---|---|---|---|
+| 1.0 | 2026-12-14 | Versión inicial: todas las secciones. | Entrega 1: PMP inicial construido con los Pasos 1 a 7 (requisitos, mapa de procesos, alcance, riesgos, estimación, cronograma, presupuesto y aplicación normativa). |
+| 2.0 | _2026-12-14_ | 1.3 Entregables, 1.4 Evolución del PMP, 2 Referencias, 4.2 Gestión de requisitos, configuración y calidad, 4.3 Gestión de riesgos, 6 Planes de apoyo (nuevos 6.1 a 6.4) y tabla de brechas. | Entrega 2: se agregó el plan de calidad (medidas de producto, medidas de calidad en uso y KPI de los procesos críticos), se estandarizó en la gestión de riesgos lo aprendido en el ciclo PDCA y se incorporaron las cuatro prácticas de mejora continua. No cambian el alcance, el cronograma, el presupuesto ni el contrato. |
+
+> El historial de la wiki permite comparar la versión 1.0 con la actual (pestaña *History* de esta página).
 
 ---
 
