@@ -49,4 +49,4 @@ La adopción del Modelo Iterativo responde a los desafíos técnicos, normativos
 
 <!-- Revisado  ✅ -->
 
-<!-- Revisión completa hasta 04c -->
+<!-- Revisión completa hasta 04c -->   
