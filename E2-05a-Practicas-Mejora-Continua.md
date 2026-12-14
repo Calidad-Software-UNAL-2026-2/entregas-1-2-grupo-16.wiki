@@ -216,3 +216,5 @@ Estas prácticas deben quedar reflejadas en la actualización del PMP ([[08a-PMP
 - **Páginas internas:** [[E2-03b-KPI-Definicion-Requisitos]], [[E2-03c-KPI-Validacion]], [[E2-03d-KPI-Gestion-Riesgos]], [[E2-04a-Ciclo-PDCA]], [[03a-Mapa-Procesos-Caracterizacion]], [[04c-Modelo-Ciclo-Vida]], [[07c‐Proceso‐Validacion]], [[07d‐Proceso‐Definicion‐Requisitos]], [[07e-Proceso-Gestion-Riesgos]] y [[08a-PMP]].
 
 <!-- Revisión completa -->
+
+<!-- Revisión  Correcta Juan José -->
