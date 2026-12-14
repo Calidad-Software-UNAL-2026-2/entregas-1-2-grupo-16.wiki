@@ -71,3 +71,5 @@ Como mínimo **una medida de la ISO/IEC 25022:2016 por característica seleccion
 - **Páginas internas:** [[01-Extension-Modelo-Verbal]], [[02b-Actores]], [[02c-Necesidades-Negocio]], [[02d-Necesidades-Interesados]], [[04b-Declaracion-Alcance]], [[07c‐Proceso‐Validacion]], [[08b-Contrato]], [[E2-01a-Seleccion-Caracteristicas]], [[E2-03c-KPI-Validacion]].
 
 <!-- Revisado  ✅ -->
+
+<!-- Revisión completa -->
