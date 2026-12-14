@@ -272,3 +272,5 @@ El detalle completo de cada riesgo está en los Issues [RSG-XX].
 ---
 
 > El Registro de Riesgos completo (causa, efecto, responsable, análisis cualitativo, estrategia, plan de acción) se lleva como Issues con label `riesgo` — ver vista "Registro de Riesgos" en el Project.
+
+<!-- Revisado  ✅ -->
