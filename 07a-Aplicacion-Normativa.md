@@ -66,4 +66,4 @@ A partir de las tres tablas anteriores, se seleccionaron tres (3) procesos que p
 
 Cinco de los doce procesos concentran cerca del 80 % de las relaciones con requisitos de calidad. El proceso de requisitos es el primero con diferencia. Gestión de Riesgos se selecciona por la tabla 1.2 (cubre el 100 % de los riesgos) y Validación por su papel en la ruta crítica y en los riesgos críticos, aunque por conteo de RNF no está entre los cinco primeros.
 
-> Por cada proceso de esta tabla se crea una página de caracterización a partir del molde [[07b-Molde-Caracterizacion-Proceso]]: [[07c‐Proceso‐Validacion]], [[07d‐Proceso‐Definicion‐Requisitos]] y [[07e‐Proceso‐Gestion‐Riesgos]], enlazadas desde esta tabla y desde `_Sidebar.md`.
+> Por cada proceso de esta tabla se crea una página de caracterización a partir del molde [[07b-Molde-Caracterizacion-Proceso]]: [[07c‐Proceso‐Validacion]], [[07d‐Proceso‐Definicion‐Requisitos]] y [[07e Proceso Gestion Riesgos]], enlazadas desde esta tabla y desde `_Sidebar.md`.
