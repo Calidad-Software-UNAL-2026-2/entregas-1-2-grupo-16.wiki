@@ -108,4 +108,4 @@ Para constancia se firma en dos ejemplares del mismo tenor, a los ____ días del
 | **Comité Evaluador Calidad de Software** | **Santiago Castro Herrera** (Representante Grupo 16) |
 | Universidad Nacional de Colombia | Equipo Consultor ScreenReader |
 
-<!-- Revisión  Correcta Juan José -->
+<!-- Revisión  Correcta Juan José -->  
