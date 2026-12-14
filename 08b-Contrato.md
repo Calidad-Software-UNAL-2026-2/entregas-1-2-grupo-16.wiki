@@ -8,8 +8,8 @@ Entre los suscritos, a saber:
 2. **EL CONTRATISTA:** **Consultora Grupo 16 — Ingeniería de Software Accesible**, equipo integrado por **Santiago Castro Herrera**, **Samuel Ramirez Muñoz**, **Daniel Vasquez Montiel**, **Santiago Duque Carmona** y **Juan José Arango**, quienes actúan de manera conjunta y solidaria y en adelante se denominarán **EL CONTRATISTA**;
 
 Hemos acordado celebrar el presente **Contrato de Desarrollo de Software**, previas las siguientes consideraciones:
-* Que **EL CONTRATANTE** requiere una solución tecnológica multiplataforma que elimine las barreras de acceso a la información digital para personas con discapacidad visual y sordoceguera.
-* Que **EL CONTRATISTA** cuenta con la capacidad técnica, metodológica y normativa (bajo los estándares ISO/IEC/IEEE 12207:2017, ISO/IEC/IEEE 29148, CMMI Nivel 2 y WCAG 2.1 Nivel AA) para diseñar, construir, verificar y validar la plataforma **ScreenReader**.
+- Que **EL CONTRATANTE** requiere una solución tecnológica multiplataforma que elimine las barreras de acceso a la información digital para personas con discapacidad visual y sordoceguera.
+- Que **EL CONTRATISTA** cuenta con la capacidad técnica, metodológica y normativa (bajo los estándares ISO/IEC/IEEE 12207:2017, ISO/IEC/IEEE 29148, CMMI Nivel 2 y WCAG 2.1 Nivel AA) para diseñar, construir, verificar y validar la plataforma **ScreenReader**.
 
 El presente contrato se regirá por las siguientes cláusulas:
 
@@ -56,18 +56,18 @@ Para la aceptación definitiva del software, **EL CONTRATISTA** garantiza el cum
 
 ### CLÁUSULA QUINTA — PLAZO DE EJECUCIÓN E HITOS
 El plazo total de ejecución del presente contrato será de **seis (6) meses calendario** contados a partir de la firma del acta de inicio (con una duración técnica estimada de **4,7 a 4,9 meses** según triangulación FPA/Planning Poker y una holgura de gestión de un mes para contingencias y validación en campo), estructurado en los siguientes hitos:
-* **Hito 1 (Mes 1):** Aprobación de línea base de requisitos, arquitectura modular y plan de gestión.
-* **Hito 2 (Mes 2):** Entrega de Iteración 1 (módulos de carga PDF/Word/HTML y lectura TTS).
-* **Hito 3 (Mes 3):** Entrega de Iteración 2 (integración hardware Braille vía `BRLTTY`/`louis` y navegación).
-* **Hito 4 (Mes 4):** Entrega de Iteración 3 (contextualización previa por IA y actualizaciones en segundo plano).
-* **Hito 5 (Mes 5 — fin de mes 6):** Verificación de estrés, validación con usuarios reales con discapacidad visual y entrega final.
+- **Hito 1 (Mes 1):** Aprobación de línea base de requisitos, arquitectura modular y plan de gestión.
+- **Hito 2 (Mes 2):** Entrega de Iteración 1 (módulos de carga PDF/Word/HTML y lectura TTS).
+- **Hito 3 (Mes 3):** Entrega de Iteración 2 (integración hardware Braille vía `BRLTTY`/`louis` y navegación).
+- **Hito 4 (Mes 4):** Entrega de Iteración 3 (contextualización previa por IA y actualizaciones en segundo plano).
+- **Hito 5 (Mes 5 — fin de mes 6):** Verificación de estrés, validación con usuarios reales con discapacidad visual y entrega final.
 
 ---
 
 ### CLÁUSULA SEXTA — VALOR DEL CONTRATO Y FORMA DE PAGO
 El valor total del presente contrato asciende a la suma de **NOVENTA Y OCHO MILLONES SETECIENTOS NOVENTA Y TRES MIL CUATROCIENTOS TRES PESOS M/CTE ($98.793.403,0 COP)**, discriminados así:
-* **Costo Base del Proyecto:** Setenta y seis millones setecientos treinta y dos mil pesos ($76.732.000,0 COP), correspondientes a talento humano, infraestructura, licencias/APIs y pruebas.
-* **Reserva de Contingencia:** Veintidós millones sesenta y un mil cuatrocientos tres pesos ($22.061.403,0 COP), destinada exclusivamente a cubrir la materialización de riesgos técnicos y operativos identificados (`[RSG-01]`, `[RSG-03]`, `[RSG-07]`, `[RSG-12]`), la cual solo podrá desembolsarse previa justificación técnica y aprobación de **EL CONTRATANTE**.
+- **Costo Base del Proyecto:** Setenta y seis millones setecientos treinta y dos mil pesos ($76.732.000,0 COP), correspondientes a talento humano, infraestructura, licencias/APIs y pruebas.
+- **Reserva de Contingencia:** Veintidós millones sesenta y un mil cuatrocientos tres pesos ($22.061.403,0 COP), destinada exclusivamente a cubrir la materialización de riesgos técnicos y operativos identificados (`[RSG-01]`, `[RSG-03]`, `[RSG-07]`, `[RSG-12]`), la cual solo podrá desembolsarse previa justificación técnica y aprobación de **EL CONTRATANTE**.
 
 Los pagos se realizarán contra entrega y aprobación de hitos verificables conforme a la Curva S aprobada: $15\%$ a la aprobación del Hito 1; $20\%$ contra Hito 2; $25\%$ contra Hito 3; $20\%$ contra Hito 4; y el $20\%$ restante contra firma del Acta de Aceptación Final (Hito 5).
 
@@ -88,10 +88,10 @@ En atención al riesgo crítico de exposición de información sensible (`[RSG-0
 
 ### CLÁUSULA NOVENA — GESTIÓN DE RIESGOS Y PENALIZACIONES POR INCUMPLIMIENTO
 **9.1 Penalizaciones específicas vinculadas a riesgos críticos:**
-* **Incumplimiento de latencia (`[RSG-03]`):** Si en las pruebas de estrés el sistema supera los $2\text{ segundos}$ en inicio de lectura/Braille en más del $0,5\%$ de las ejecuciones o los $3\text{ segundos}$ en contextualización IA, **EL CONTRATISTA** dispondrá de diez (10) días hábiles para optimizar el motor sin costo adicional; vencido dicho plazo, se aplicará una multa del **$0,5\%$ del valor base por cada semana de retraso**, hasta un tope del $10\%$.
-* **Incumplimiento de usabilidad accesible (`[RSG-15]`):** Si en la validación con usuarios con discapacidad visual el sistema obtiene un puntaje SUS $\le 68$ o satisfacción $\le 85\%$, **EL CONTRATISTA** deberá ejecutar a su propio costo un ciclo de remediación UX accesible antes de habilitar el pago del Hito 5.
-* **Fallas de continuidad o disponibilidad (`[RSG-09]` y `[RSG-16]`):** Si una actualización en segundo plano interrumpe una lectura activa o la caída de una API externa deja inoperante el lector por ausencia del respaldo local previsto, se descontará el **$1\%$ del pago del hito correspondiente** por cada incidente crítico no subsanado en 48 horas.
-* **Retrasos injustificados en el cronograma (`[RSG-12]`):** El incumplimiento injustificado en las fechas de entrega de los hitos de ruta crítica acarreará una cláusula penal moratoria equivalente al **$0,5\%$ del valor del hito retrasado por cada día calendario de mora**, sin exceder el $10\%$ del valor total del contrato.
+- **Incumplimiento de latencia (`[RSG-03]`):** Si en las pruebas de estrés el sistema supera los $2\text{ segundos}$ en inicio de lectura/Braille en más del $0,5\%$ de las ejecuciones o los $3\text{ segundos}$ en contextualización IA, **EL CONTRATISTA** dispondrá de diez (10) días hábiles para optimizar el motor sin costo adicional; vencido dicho plazo, se aplicará una multa del **$0,5\%$ del valor base por cada semana de retraso**, hasta un tope del $10\%$.
+- **Incumplimiento de usabilidad accesible (`[RSG-15]`):** Si en la validación con usuarios con discapacidad visual el sistema obtiene un puntaje SUS $\le 68$ o satisfacción $\le 85\%$, **EL CONTRATISTA** deberá ejecutar a su propio costo un ciclo de remediación UX accesible antes de habilitar el pago del Hito 5.
+- **Fallas de continuidad o disponibilidad (`[RSG-09]` y `[RSG-16]`):** Si una actualización en segundo plano interrumpe una lectura activa o la caída de una API externa deja inoperante el lector por ausencia del respaldo local previsto, se descontará el **$1\%$ del pago del hito correspondiente** por cada incidente crítico no subsanado en 48 horas.
+- **Retrasos injustificados en el cronograma (`[RSG-12]`):** El incumplimiento injustificado en las fechas de entrega de los hitos de ruta crítica acarreará una cláusula penal moratoria equivalente al **$0,5\%$ del valor del hito retrasado por cada día calendario de mora**, sin exceder el $10\%$ del valor total del contrato.
 
 **9.2 Fuerza mayor:** Ninguna de las partes será responsable por retrasos derivados de eventos de fuerza mayor debidamente comprobados, siempre que se notifiquen dentro de las 48 horas siguientes a su ocurrencia.
 
