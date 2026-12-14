@@ -58,3 +58,4 @@ cada actor para que se cumpla la necesidad de negocio._
 > (`tipo:modulo`) y sus requisitos son sub-issues (`tipo:funcional` /
 > `tipo:no-funcional`). Se listan, agrupados por módulo, en la vista
 > "Registro de Requisitos" del GitHub Project — no en esta página.
+  
