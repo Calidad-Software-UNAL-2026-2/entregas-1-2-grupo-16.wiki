@@ -22,11 +22,13 @@
 
 <img width="1800" height="900" alt="ishikawa-pdca" src="https://github.com/user-attachments/assets/c431beb6-3636-45d2-8b92-4e7b9b59f541" />
 
+El diagrama tiene el efecto (KPI-1 = 40 %) en la cabeza y las cuatro categorías: personas, proceso y herramientas (las tres mínimas que pide la rúbrica) más entorno/externos. Las dos causas marcadas con ★ son las que se analizan con los 5 porqués. Cada causa se explica en la tabla siguiente.
+
 | Categoría | Causa | Explicación |
 |---|---|---|
 | Personas | Priorización exclusiva de entregables de código sobre tareas de gestión | Los integrantes del equipo concentran su tiempo disponible en el desarrollo de funcionalidades (OCR, TTS, integración Braille) y dejan las tareas preventivas de riesgo como trabajo secundario para el final de cada iteración. |
 | Personas | Falta de hábito para reportar avances en los *issues* de riesgo | Aunque cada riesgo tiene un responsable asignado en GitHub, no existe una rutina semanal para registrar bloqueos o avances parciales antes de la fecha límite. |
-| Proceso | Revisión de disparadores demasiado espaciada (solo al cierre de iteración) | Según la caracterización inicial del proceso, los disparadores y estados se auditan al cierre de cada hito o iteración. Cuando una actividad dura entre 3 y 4 semanas (como `[ACT-13]`), los retrasos se descubren cuando la fecha de mitigación ya venció. |
+| Proceso | Revisión de disparadores demasiado espaciada (solo al cierre de iteración) | La estrategia de [[05a-Intro-Gestion-Riesgos]] (sección 3.2) pide revisión **semanal** de los riesgos críticos, pero la caracterización operativa del proceso ([[07e-Proceso-Gestion-Riesgos]], sección 4.3) solo programó la revisión de disparadores al cierre de cada hito, y eso fue lo que el equipo ejecutó. Cuando una actividad dura entre 3 y 4 semanas (como `[ACT-13]`), los retrasos se descubren cuando la fecha de mitigación ya venció. |
 | Proceso | Acciones de mitigación formuladas como tareas grandes sin subtareas ni criterios de avance | Varios planes de mitigación (como gestionar convenios institucionales) se registraron como un único bloque de trabajo en el *issue*, dificultando estimar su esfuerzo real dentro de la planeación semanal. |
 | Herramientas | Ausencia de recordatorios automáticos de fechas límite en GitHub Projects | El tablero *Registro de Riesgos* almacena la fecha objetivo de cada mitigación, pero no genera notificaciones proactivas cuando una acción está próxima a vencer. |
 | Herramientas | Desconexión entre el tablero de riesgos y el tablero diario de desarrollo | Los integrantes revisan a diario el tablero de tareas técnicas de la iteración, pero rara vez abren la vista de *Registro de Riesgos*, perdiendo visibilidad sobre sus responsabilidades preventivas. |
@@ -40,13 +42,13 @@ Causa o causas seleccionadas del Ishikawa: *Revisión de disparadores demasiado 
 |---|---|---|
 | 1 | ¿Por qué el 60% de las acciones de mitigación llegaron vencidas al cierre de `[ACT-13]` sin que el equipo reaccionara antes? | Porque nadie advirtió que las tareas estaban estancadas hasta que se realizó la auditoría formal de riesgos al finalizar la iteración. |
 | 2 | ¿Por qué nadie advirtió durante las semanas de la iteración que esas acciones estaban estancadas? | Porque los responsables solo revisaban el tablero de tareas de desarrollo diario y no consultaban la vista separada de *Registro de Riesgos*. |
-| 3 | ¿Por qué las acciones de mitigación no aparecían en el flujo diario de trabajo de cada responsable? | Porque en la definición inicial del proceso se decidió gestionar los riesgos únicamente en su propia vista de proyecto, sin vincular sus acciones preventivas al backlog activo de trabajo semanal. |
-| 4 | ¿Por qué se diseñó el seguimiento de riesgos separado de la planeación y seguimiento semanal del desarrollo? | Porque el equipo asumió que revisar los riesgos una vez al cierre de cada iteración era suficiente para un proyecto académico y no previó que las tareas de mitigación competirían por tiempo con las tareas de programación. |
-| 5 | ¿Por qué las tareas de mitigación perdieron prioridad frente a las tareas de programación dentro de la iteración? | Porque no existía una regla operativa que integrara las acciones de mitigación con vencimiento próximo dentro del tablero activo de trabajo ni un espacio fijo de seguimiento semanal para verificar su avance. |
+| 3 | ¿Por qué las acciones de mitigación no aparecían en el flujo diario de trabajo de cada responsable? | Porque en la definición del proceso ([[07e-Proceso-Gestion-Riesgos]], sección 4.3) los riesgos se gestionan únicamente en su propia vista de proyecto, sin vincular sus acciones preventivas al backlog activo de trabajo semanal. |
+| 4 | ¿Por qué no se cumplió la revisión semanal de riesgos críticos que ya pedía la estrategia de [[05a-Intro-Gestion-Riesgos]]? | Porque esa regla quedó escrita como política, pero al operar el proceso en [[07e-Proceso-Gestion-Riesgos]] solo se programó la auditoría por hito: no se definió **quién**, **cuándo** ni **en qué espacio** se haría la revisión semanal, así que en la práctica nunca ocurrió. |
+| 5 | ¿Por qué no se definió ese mecanismo operativo al caracterizar el proceso? | Porque el equipo asumió que, con los riesgos registrados y con responsable en su propia vista, el seguimiento ocurriría solo; no previó que las mitigaciones competirían por tiempo con las tareas de programación. Faltó una **regla operativa** (que el equipo sí controla) que pusiera las mitigaciones próximas a vencer en el tablero activo y fijara un espacio semanal para revisarlas. |
 
 ### 1.3 Hipótesis de causa raíz
 
-La desviación en el cumplimiento oportuno de las acciones de mitigación se debe a una **falla de integración operativa entre el proceso de Gestión de Riesgos y la ejecución semanal del desarrollo**: al mantener las mitigaciones aisladas en la vista de *Registro de Riesgos* y auditarlas únicamente al cierre de cada iteración o hito, las tareas preventivas pierden visibilidad diaria y compiten en desventaja contra las tareas de programación. Se plantea la hipótesis de que **si se integran las acciones de mitigación próximas a vencer como elementos visibles en el tablero activo de trabajo y se instaura un chequeo breve de 10 minutos en la reunión semanal de seguimiento**, el equipo detectará bloqueos a tiempo y elevará el cumplimiento oportuno por encima de la meta del 90%.
+La desviación en el cumplimiento oportuno de las acciones de mitigación se debe a una **falla de integración operativa entre el proceso de Gestión de Riesgos y la ejecución semanal del desarrollo**: la revisión semanal de riesgos críticos estaba definida como política en [[05a-Intro-Gestion-Riesgos]], pero nunca se convirtió en una rutina con responsable, momento y herramienta; al mantener las mitigaciones aisladas en la vista de *Registro de Riesgos* y auditarlas únicamente al cierre de cada iteración o hito, las tareas preventivas pierden visibilidad diaria y compiten en desventaja contra las tareas de programación. Se plantea la hipótesis de que **si se integran las acciones de mitigación próximas a vencer como elementos visibles en el tablero activo de trabajo y se instaura un chequeo breve de 10 minutos en la reunión semanal de seguimiento**, el equipo detectará bloqueos a tiempo y elevará el cumplimiento oportuno por encima de la meta del 90%.
 
 ### 1.4 Plan de acción
 
@@ -83,6 +85,24 @@ Aunque el resultado (87,5%) quedó ligeramente por debajo de la meta del 90% por
 
 | Artefacto (definición del proceso de la Entrega 1, sección del PMP, plantilla o práctica del equipo) | Cambio que se estandariza |
 |---|---|
-| **Caracterización de Gestión de Riesgos** (`07e-Proceso-Gestion-Riesgos`, sección 4.3) | Se actualiza la frecuencia de monitoreo operativo: además de la auditoría formal al cierre de cada hito o iteración, se establece como obligatorio el seguimiento semanal de acciones preventivas próximas a vencer. |
-| **Plan de Gestión del Proyecto — PMP** (`08a-PMP`, sección de Seguimiento y Control / Gestión de Riesgos) | Se incorpora la regla de que toda acción de mitigación de riesgo crítico o alto con vencimiento dentro del horizonte de las próximas 3 semanas debe reflejarse como tarjeta vinculada en el tablero activo de trabajo. |
+| **Caracterización de Gestión de Riesgos** ([[07e-Proceso-Gestion-Riesgos]], sección 4.3) | Se actualiza la frecuencia de monitoreo operativo: además de la auditoría formal al cierre de cada hito o iteración, se establece como obligatorio el seguimiento semanal de acciones preventivas próximas a vencer. |
+| **Plan de Gestión del Proyecto — PMP** ([[08a-PMP]], sección 4.3 Gestión de riesgos, versión 2.0) | Se incorpora la regla de que toda acción de mitigación de riesgo crítico o alto con vencimiento dentro del horizonte de las próximas 3 semanas debe reflejarse como tarjeta vinculada en el tablero activo de trabajo. |
 | **Práctica de gestión del equipo (Reunión semanal y tablero GitHub Projects)** | Se estandariza el bloque fijo de 10 minutos de revisión de riesgos en la reunión semanal y el uso de la etiqueta `riesgo: vence-pronto` cada lunes. Asimismo, se establece una regla de estimación: toda acción de mitigación que dependa de terceros externos debe incluir al menos 5 días hábiles de holgura adicional en su fecha límite. |
+
+### 4.1 Lección aprendida (la meta no se alcanzó del todo)
+
+El resultado (87,5 %) sacó al proceso de la zona de alerta, pero **no alcanzó la meta del 90 %**. Por eso, además de estandarizar lo que funcionó, se registra la lección aprendida:
+
+- **Lección aprendida:** las acciones de mitigación que dependen de terceros (instituciones aliadas para `[RSG-07]`) no se pueden planificar con los mismos plazos que una tarea interna. Una política escrita (la revisión semanal de [[05a-Intro-Gestion-Riesgos]]) no sirve si no tiene responsable, momento y herramienta definidos.
+- **Dónde queda registrada:** en el acta de la retrospectiva de cierre de `[ACT-14]` (práctica PC-04 de [[E2-05a-Practicas-Mejora-Continua]]) y en esta página.
+
+### 4.2 Siguiente ciclo propuesto (no se simula)
+
+| Elemento | Propuesta |
+|---|---|
+| **Problema** | Las mitigaciones que dependen de terceros siguen siendo la única fuente de incumplimiento de KPI-1 (1 de 8 acciones). |
+| **Línea base** | 87,5 % (resultado de este ciclo). |
+| **Hipótesis a probar** | Si las mitigaciones externas se inician con al menos 5 días hábiles de holgura y con una fecha intermedia de confirmación del tercero, KPI-1 llegará a ≥ 90 % sin depender de la suerte. |
+| **Acciones** | Aplicar la regla de holgura de 5 días hábiles a todas las mitigaciones con dependencia externa; crear una fecha de "confirmación del tercero" a mitad del plazo; si el tercero no confirma en esa fecha, activar de inmediato el plan de contingencia (por ejemplo, la segunda institución aliada para `[RSG-07]`). |
+| **Cuándo** | Durante `[ACT-16]` y `[ACT-18]`, que es donde se concentran las dependencias externas (usuarios para las pruebas). |
+| **Cómo se verifica** | Medir KPI-1 de [[E2-03d-KPI-Gestion-Riesgos]] al cierre de `[ACT-18]` y compararlo con la línea base de 87,5 % y con la meta del 90 %. |
