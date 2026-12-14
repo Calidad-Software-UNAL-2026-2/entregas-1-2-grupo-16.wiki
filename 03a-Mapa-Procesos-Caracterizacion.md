@@ -232,3 +232,4 @@ Elabore un diagrama (herramienta libre) que muestre los tres tipos de procesos y
 <!-- Revisado  ✅ -->
 
 <!-- Revisión completa -->
+<!-- Revisión  Correcta Juan José -->
