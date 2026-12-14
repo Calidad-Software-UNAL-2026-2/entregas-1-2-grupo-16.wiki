@@ -25,3 +25,4 @@ _El porqué de alto nivel del proyecto: qué problema de negocio resuelve._
 | ID  | Evolución y sostenibilidad de la solución tecnológica |
 | :-- | :--------------------------- |
 | N-06 | El proyecto necesita contar con una solución que pueda mantenerse y evolucionar conforme surjan nuevas necesidades de sus usuarios y cambios en el entorno tecnológico. Esto implica facilitar la incorporación de mejoras, la corrección de problemas y la ampliación de sus capacidades, procurando conservar la continuidad del servicio. |
+  
