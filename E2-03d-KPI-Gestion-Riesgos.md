@@ -64,3 +64,5 @@ Las preguntas se derivan de lo que hizo crítico al proceso en la Entrega 1: los
 - **ISO/IEC/IEEE 12207:2017:** Gestión de Riesgos (6.3.4).
 - **CMMI-DEV v1.3:** RSKM (SG 1, SG 2 y SG 3; SP 1.1–1.3, SP 2.1–2.2 y SP 3.1–3.2), en el marco de **GG 2**.
 - **Páginas internas:** [07a-Aplicacion-Normativa](07a-Aplicacion-Normativa), [07e-Proceso-Gestion-Riesgos](07e-Proceso-Gestion-Riesgos), [06b-Presupuesto-Curva-S](06b-Presupuesto-Curva-S), [E2-01a-Seleccion-Caracteristicas](E2-01a-Seleccion-Caracteristicas), [E2-03a-Molde-KPI-Proceso](E2-03a-Molde-KPI-Proceso), [E2-04a-Ciclo-PDCA](E2-04a-Ciclo-PDCA), [E2-05a-Practicas-Mejora-Continua](E2-05a-Practicas-Mejora-Continua) y [08a-PMP](08a-PMP).
+
+<!-- Revisado  ✅ -->
