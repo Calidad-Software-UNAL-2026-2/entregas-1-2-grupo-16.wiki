@@ -137,3 +137,5 @@ En cumplimiento del principio de rigor normativo y transparencia del *tailoring*
 | **Plan de Operación Prolongada y Retiro del Sistema** (*Transition to Operations & Disposal*) | ISO 16326:2009 / ISO 12207 (6.4.12–6.4.13) | El horizonte del contrato cubre únicamente los 6 meses de desarrollo, validación y entrega piloto; la operación multianual y el retiro definitivo quedan fuera de alcance. |
 | **Gobierno Corporativo, Gestión de Portafolio y Nivel de Madurez 3** (*GG 3: GP 3.1 y GP 3.2*) | ISO 12207 (6.2) / CMMI Nivel 3 | Al tratarse de una ejecución académica única, no existen procesos estándar organizacionales ni activos históricos corporativos de mejora continua; el equipo opera bajo **CMMI Nivel 2 (GG 2: Proceso Administrado)**. |
 | **Monitoreo Cuantitativo de Valor Ganado (EVM) en Ejecución** | ISO 16326:2009 / CMMI PMC | El proyecto se entrega en fase de planificación y diseño detallado; se define la línea base de la Curva S, pero no se registran costos reales (*Actual Cost*) ni valor ganado (*Earned Value*) de ejecución posterior. |
+
+<!-- Revisión completa -->
