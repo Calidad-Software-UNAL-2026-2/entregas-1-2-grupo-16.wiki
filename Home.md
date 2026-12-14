@@ -61,7 +61,7 @@ La Entrega 2 se trabaja en este mismo repositorio, en esta wiki y en el mismo Pr
 | 3 | KPI de cada proceso crítico | [[E2-03b-KPI-Definicion-Requisitos]], [[E2-03c-KPI-Validacion]] y [[E2-03d-KPI-Gestion-Riesgos]] (molde: [[E2-03a-Molde-KPI-Proceso]]) | ✅ |
 | 4 | Un ciclo PDCA | [[E2-04a-Ciclo-PDCA]] | ✅ |
 | 5 | Prácticas de mejora continua | [[E2-05a-Practicas-Mejora-Continua]] | ✅ |
-| 6 | PMP actualizado con historial de revisiones | [[08a-PMP]] (la misma página de la Entrega 1) | ⬜ |
+| 6 | PMP actualizado con historial de revisiones | [[08a-PMP]] (la misma página de la Entrega 1) | ✅ |
 
 **Paso 6 — historial de revisiones.** Al inicio de [[08a-PMP]] agreguen una tabla como esta, en lenguaje natural. La versión de la Entrega 1 es la primera:
 
