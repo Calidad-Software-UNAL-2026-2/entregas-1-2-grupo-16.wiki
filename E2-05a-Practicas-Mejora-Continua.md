@@ -214,3 +214,5 @@ Estas prácticas deben quedar reflejadas en la actualización del PMP ([[08a-PMP
 - **CMMI-DEV v1.3:** VER (SG 1, SG 2 y SG 3; en particular SP 2.1–2.3), RD (SP 3.3–3.4), REQM (SP 1.4), RSKM (SP 3.2), PMC (SP 1.3 y SG 2), CAR, OPF y CM. El equipo aplica estas prácticas en el marco de **GG 2 (proceso administrado)**, coherente con el nivel de madurez declarado en la Entrega 1 y con el *tailoring* de RSKM ya justificado en [[05a-Intro-Gestion-Riesgos]] y [[07e-Proceso-Gestion-Riesgos]].
 - **Prácticas vistas en clase:** revisión por pares, integración continua, automatización de pruebas, gestión visual con tablero Kanban, retrospectivas, Kaizen y análisis de causa raíz con los 5 porqués.
 - **Páginas internas:** [[E2-03b-KPI-Definicion-Requisitos]], [[E2-03c-KPI-Validacion]], [[E2-03d-KPI-Gestion-Riesgos]], [[E2-04a-Ciclo-PDCA]], [[03a-Mapa-Procesos-Caracterizacion]], [[04c-Modelo-Ciclo-Vida]], [[07c‐Proceso‐Validacion]], [[07d‐Proceso‐Definicion‐Requisitos]], [[07e-Proceso-Gestion-Riesgos]] y [[08a-PMP]].
+
+<!-- Revisión completa -->
