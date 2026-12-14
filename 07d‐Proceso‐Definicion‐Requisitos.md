@@ -74,3 +74,5 @@ Tomando las necesidades aprobadas (`N-01` a `N-06`), el equipo ejecutó **ISO 6.
 Antes de congelar la especificación, el equipo aplicó **ISO 6.4.3.3 c (c.1–c.2)** y **CMMI RD SP 3.3–SP 3.4**, revisando de forma cruzada todos los issues para verificar suficiencia y detectar contradicciones. Durante esta revisión se descubrió la inconsistencia entre el umbral de inicio de lectura de $< 3\text{ s}$ y el tiempo máximo de respuesta de $\le 2\text{ s}$ (registrada y tratada como riesgo crítico `[RSG-14]`), fijando criterios de medición exactos por tipo de operación para eliminar la ambigüedad.
 
 Finalmente, con apoyo de la revisión del docente/monitor como representante de los interesados (**ISO 6.4.3.3 c.3** y **GP 2.7**), el equipo aprobó formalmente el conjunto de 38 RF y 16 RNF (**ISO 6.4.3.3 d.1, d.3**). Desde ese momento, cada requisito quedó trazado desde su necesidad de origen hasta su módulo e iteración (**d.2** y **REQM SP 1.4**), bajo control de configuración en GitHub (**GP 2.6** y **REQM SP 1.3**), asegurando que cualquier solicitud posterior de cambio pase por evaluación de impacto para evitar *scope creep* (`[RSG-11]`).
+
+<!-- Revisado  ✅ -->
