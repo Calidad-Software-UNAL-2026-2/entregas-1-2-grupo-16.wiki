@@ -15,4 +15,6 @@ _Interacciones con otros sistemas o servicios mencionados o inferidos
 | Audios de retroalimentación pregrabados | Reproduce los audios ante ciertos eventos del sistema | Necesario para informar al usuario el estado de cada interacción que realiza con el sistema |
 | Vosk | Librería de Python para reconocimiento de voz del usuario | Necesario para procesar los comandos de voz emitidos por el usuario |
 
+<!-- Revisión completa hasta 02e -->
+
 
