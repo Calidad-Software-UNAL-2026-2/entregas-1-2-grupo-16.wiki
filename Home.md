@@ -73,3 +73,6 @@ La Entrega 2 se trabaja en este mismo repositorio, en esta wiki y en el mismo Pr
 **Paso 6 — revisión cruzada.** Antes de consolidar el PMP, cada artefacto lo revisa un integrante distinto de quien lo elaboró. Dejen evidencia de esa revisión: comentarios en los issues o commits de verificación en las páginas de la wiki.
 
 > Marca ✅ cuando un artefacto esté listo. Recuerden que cualquier integrante debe poder explicar cualquier medida, KPI o parte del ciclo PDCA en la sustentación.
+
+
+<!-- Revisión de la entrega 1 y 2 completa, completos todos los pasos -->
