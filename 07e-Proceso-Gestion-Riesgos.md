@@ -78,3 +78,5 @@ Recorriendo la extensión del modelo verbal, los requisitos y la EDT, el equipo 
 Para cada riesgo fuera de umbral se formularon estrategias de respuesta (**ISO 6.3.4.3 c.4, d.1** y **CMMI SP 3.1**): por ejemplo, mitigar `[RSG-03]` mediante procesamiento por flujo continuo (*streaming* de la primera página) con contingencia de alerta sonora de carga; mitigar `[RSG-07]` gestionando convenios tempranos con instituciones educativas aliadas (**GP 2.7**); evitar `[RSG-08]` (fuga de documentos) procesando archivos en memoria temporal encriptada sin persistencia; y transferir `[RSG-09]` (caída de APIs externas) mediante acuerdos de nivel de servicio y respaldo local con Vosk/spaCy.
 
 La exposición de los riesgos críticos alimentó directamente el cálculo de la reserva de contingencia ($22.061.403\text{ COP}$) en el presupuesto del Paso 6 (**ISO 6.3.4.3 d.2, d.4**). Finalmente, se instauró la revisión periódica de disparadores al cierre de cada hito (**ISO 6.3.4.3 b.3, e.1, e.3** y **SP 3.2**) y se congeló la línea base de riesgos en GitHub (**GP 2.6**).
+
+<!-- Revisión completa hasta 07e -->
