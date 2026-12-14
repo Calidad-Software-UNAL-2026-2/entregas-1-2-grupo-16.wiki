@@ -29,3 +29,5 @@ hitos, PERT, ruta crítica) para quien revise sin tener que interpretar
 todo directamente desde la herramienta._
 
 - Los hitos y actividades se tomaron directamente del EDT construido en el Paso 4. Para cada actividad se estimó un tiempo en días optimista, uno probable y uno pesimista, con los que luego se calcularon el tiempo esperado, la desviación estándar, ES, EF, LS y LF, con todas usando sus respectivas fórmulas. Se definió también qué actividades dependen de otras y cuáles se pueden hacer en paralelo. Por último, en el cronograma de la pestaña Project se iban agregando una a una las actividades con sus respectivas fechas de inicio y final, teniendo en cuenta los días que tomaría cada una y las dependencias entre ellas. Como supuestos, se empezó a contar desde el 4 de Enero de 2027 que comienza un día Lunes, se contaron únicamente los días hábiles (lunes-viernes) y se alcanzó una duración estimada de 5 meses, que coincide con el valor aproximado por las técnicas FPA y Planning Poker.
+
+<!-- Revisado  ✅ -->
