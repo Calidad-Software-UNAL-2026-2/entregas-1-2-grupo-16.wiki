@@ -12,3 +12,5 @@ y de la extensión del Paso 1._
 | **Desarrolladores de software** | Equipo técnico responsable de diseñar, construir y mantener la arquitectura modular en Python, integrar los componentes de procesamiento documental, IA/PLN, síntesis de voz y controladores Braille (`louis` y `BRLTTY`), mantener el registro de versiones y verificar los criterios de rendimiento, seguridad, compatibilidad y confiabilidad. | Inferido |
 
 <!-- Revisado  ✅ -->
+
+   
