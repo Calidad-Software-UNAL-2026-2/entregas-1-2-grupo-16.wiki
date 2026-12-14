@@ -1,6 +1,6 @@
 # Paso 7e — Caracterización de Proceso: Gestión de Riesgos
 
-**Responsable del ejercicio:** Santiago Castro
+**Responsable del ejercicio:** Juan José Arango
 
 ---
 
