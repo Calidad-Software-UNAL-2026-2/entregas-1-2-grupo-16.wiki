@@ -10,3 +10,5 @@ y de la extensión del Paso 1._
 | **Organizaciones no gubernamentales (ONG)** | Entidades que acompañan a personas con discapacidad visual para facilitar su inclusión y el acceso a materiales informativos; comunican dificultades y necesidades detectadas durante el acompañamiento y envían reportes o sugerencias para orientar mejoras en la plataforma. | Inferido |
 | **Educadores** | Actores del ámbito educativo que requieren herramientas tecnológicas accesibles para que los estudiantes con discapacidad visual accedan de manera autónoma a materiales educativos y documentales, aportando en la identificación de necesidades del dominio. | Inferido |
 | **Desarrolladores de software** | Equipo técnico responsable de diseñar, construir y mantener la arquitectura modular en Python, integrar los componentes de procesamiento documental, IA/PLN, síntesis de voz y controladores Braille (`louis` y `BRLTTY`), mantener el registro de versiones y verificar los criterios de rendimiento, seguridad, compatibilidad y confiabilidad. | Inferido |
+
+<!-- Revisado  ✅ -->
