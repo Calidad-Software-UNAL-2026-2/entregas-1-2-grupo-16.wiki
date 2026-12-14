@@ -74,5 +74,5 @@ La Entrega 2 se trabaja en este mismo repositorio, en esta wiki y en el mismo Pr
 
 > Marca ✅ cuando un artefacto esté listo. Recuerden que cualquier integrante debe poder explicar cualquier medida, KPI o parte del ciclo PDCA en la sustentación.
 
-
+<!-- Revisado  ✅ -->
 <!-- Revisión de la entrega 1 y 2 completa, completos todos los pasos -->
