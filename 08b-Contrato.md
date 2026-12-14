@@ -5,7 +5,7 @@
 
 Entre los suscritos, a saber:
 1. **EL CONTRATANTE:** **Red de Instituciones Educativas y Bibliotecas Inclusivas / Comité Evaluador del Proyecto ScreenReader**, entidad representada para efectos del presente acuerdo por el **Comité Evaluador de Calidad de Software (UNAL)**, quien en adelante se denominará **EL CONTRATANTE**; y
-2. **EL CONTRATISTA:** **Consultora Grupo 16 — Ingeniería de Software Accesible**, equipo integrado por **Santiago Castro Herrera**, **Samuel Ramirez Muñoz**, **Daniel Vasquez Montiel**, **Santiago Duque Carmona** y **Juan José**, quienes actúan de manera conjunta y solidaria y en adelante se denominarán **EL CONTRATISTA**;
+2. **EL CONTRATISTA:** **Consultora Grupo 16 — Ingeniería de Software Accesible**, equipo integrado por **Santiago Castro Herrera**, **Samuel Ramirez Muñoz**, **Daniel Vasquez Montiel**, **Santiago Duque Carmona** y **Juan José Arango**, quienes actúan de manera conjunta y solidaria y en adelante se denominarán **EL CONTRATISTA**;
 
 Hemos acordado celebrar el presente **Contrato de Desarrollo de Software**, previas las siguientes consideraciones:
 * Que **EL CONTRATANTE** requiere una solución tecnológica multiplataforma que elimine las barreras de acceso a la información digital para personas con discapacidad visual y sordoceguera.
