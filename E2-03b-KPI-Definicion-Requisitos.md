@@ -64,3 +64,5 @@ Las preguntas se derivan de lo que hizo crítico al proceso en la Entrega 1: los
 - **ISO/IEC/IEEE 12207:2017:** Definición de Requisitos del Sistema/Software (6.4.3).
 - **CMMI-DEV v1.3:** RD (SG 2, SG 3; SP 2.1–2.3 y SP 3.3–3.4) y REQM (SG 1; SP 1.3–1.4), en el marco de **GG 2**.
 - **Páginas internas:** [07a-Aplicacion-Normativa](07a-Aplicacion-Normativa), [07d-Proceso-Definicion-Requisitos](07d-Proceso-Definicion-Requisitos), [E2-01a-Seleccion-Caracteristicas](E2-01a-Seleccion-Caracteristicas), [E2-03a-Molde-KPI-Proceso](E2-03a-Molde-KPI-Proceso), [E2-04a-Ciclo-PDCA](E2-04a-Ciclo-PDCA), [E2-05a-Practicas-Mejora-Continua](E2-05a-Practicas-Mejora-Continua) y [08a-PMP](08a-PMP).
+
+<!-- Revisión: Pagina Correcta -->
