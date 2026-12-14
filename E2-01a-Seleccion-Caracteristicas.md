@@ -43,3 +43,5 @@ El equipo docente ya agregó al Project del equipo la vista **Plan de Medición*
 Así se ven todas las medidas agrupadas bajo su característica, y se distingue a simple vista cuáles provienen de un RNF y cuáles son necesidades implícitas. Una medida que aparece en el grupo *No Parent issue* aún no se ha asociado a su característica.
 
 <!-- Revisión completa -->
+
+<!-- Revisión  Correcta Juan José -->
