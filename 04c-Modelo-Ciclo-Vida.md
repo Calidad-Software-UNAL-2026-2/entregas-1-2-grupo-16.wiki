@@ -46,3 +46,5 @@ La adopción del Modelo Iterativo responde a los desafíos técnicos, normativos
 
 4. **Gestión Flexible de la Complejidad Tecnológica:**
    - Al aislar la lógica de lectura básica (Iteración 1) de la integración Braille (Iteración 2) y del motor de IA (Iteración 3), el equipo puede enfocar sus recursos de desarrollo y aseguramiento de calidad por capas, evitando la sobrecarga cognitiva de abordar todos los módulos complejos en un solo bloque de codificación.
+
+<!-- Revisado  ✅ -->
