@@ -139,3 +139,5 @@ En cumplimiento del principio de rigor normativo y transparencia del *tailoring*
 | **Monitoreo Cuantitativo de Valor Ganado (EVM) en Ejecución** | ISO 16326:2009 / CMMI PMC | El proyecto se entrega en fase de planificación y diseño detallado; se define la línea base de la Curva S, pero no se registran costos reales (*Actual Cost*) ni valor ganado (*Earned Value*) de ejecución posterior. |
 
 <!-- Revisión completa -->
+
+<!-- Revisión  Correcta Juan José -->
