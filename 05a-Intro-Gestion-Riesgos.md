@@ -277,4 +277,4 @@ El detalle completo de cada riesgo está en los Issues [RSG-XX].
 
 <!-- Revisión completa -->
 
-<!-- Revisión  Correcta Juan José -->
+<!-- Revisión  Correcta Juan José -->  
